@@ -25,7 +25,7 @@
 **流れ**
 
 ```mermaid
-flowchart LR
+flowchart TD
     A["📦 打者ごとの年度別成績<br/>（mlb-data-pipeline が公開している<br/>Hugging Face のデータ）"] --> B["🧮 Stan で年齢カーブを推定<br/>（GitHub Actions で実行）"]
     B --> C["🔮 2025 年の wOBA を予測<br/>（2024 年までのデータだけ使用）"]
     C --> D["⚖️ 実際の 2025 年と比べて<br/>Marcel・年齢カーブなしと勝負"]
