@@ -1,8 +1,8 @@
-"""README figure for the 2025 aging test, drawn from the committed run output.
+"""README figures for the aging tests, drawn from the committed run outputs.
 
-Reads aging/runs/final-20260926T081005Z/results.json (read only; never
-regenerated) and writes docs/images/result_2025.png. Every number shown comes
-from that file; wOBA is shown in points (1 pt = .001), as in the GIFs.
+Reads results.json of the 2025 and the 2026 run (read only; never regenerated)
+and writes docs/images/result_2025.png and docs/images/result_2026.png (both
+seasons side by side, not pooled). Every number shown comes from those files; wOBA is shown in points (1 pt = .001), as in the GIFs.
 
     python docs/make_readme_figs.py
 """
@@ -20,6 +20,8 @@ plt.rcParams["axes.unicode_minus"] = False
 ROOT = Path(__file__).resolve().parents[1]
 RUN = ROOT / "aging" / "runs" / "final-20260926T081005Z"
 OUT = ROOT / "docs" / "images" / "result_2025.png"
+RUN26 = ROOT / "aging" / "runs" / "final2026-20261226T002616Z"
+OUT26 = ROOT / "docs" / "images" / "result_2026.png"
 READ_JA = {"indistinguishable": "区別できない", "better": "良い", "worse": "悪い"}
 BLUE, GREY, INK = "#3b5b92", "#9aa3ad", "#222222"
 
@@ -79,5 +81,42 @@ def main():
     print(OUT, OUT.stat().st_size)
 
 
+def two_seasons():
+    runs = {}
+    for year, d in ((2025, RUN), (2026, RUN26)):
+        assert json.loads((d / "selection.json").read_text())["read"] == "first"
+        assert json.loads((d / "meta.json").read_text())["eval_season"] == year
+        runs[year] = json.loads((d / "results.json").read_text())
+    short = {"indistinguishable": "区別できない", "aging is better": "年齢カーブありが良い",
+             "aging is worse": "年齢カーブありが悪い"}
+    comps = [("aging - marcel (wmae)", "昔からある予測法（Marcel）と比べて"),
+             ("aging - no_aging (wmae)", "年齢の影響を抜いた同じモデルと比べて")]
+    fig, axes = plt.subplots(1, 2, figsize=(12, 4.3), sharex=True)
+    for ax, (k, title) in zip(axes, comps):
+        for y, year in ((1, 2025), (0, 2026)):
+            c = runs[year]["comparisons"][k]
+            lo, d, hi = c["ci95"][0] * 1000, c["diff"] * 1000, c["ci95"][1] * 1000
+            col = GREY if c["reading"] == "indistinguishable" else BLUE
+            ax.plot([lo, hi], [y, y], color=col, lw=5, solid_capstyle="round")
+            ax.plot(d, y, "o", color="white", mec=col, mew=2.5, ms=11)
+            ax.text(d, y + 0.2, f"{d:+.2f}  [{lo:+.2f}, {hi:+.2f}]", ha="center", fontsize=10.5, color=INK, bbox=dict(fc="white", ec="none", pad=1.5))
+            ax.text(d, y - 0.33, short[c["reading"]], ha="center", fontsize=12, color=INK, bbox=dict(fc="white", ec="none", pad=1.5))
+        ax.axvline(0, color=INK, lw=1)
+        ax.set_yticks([1, 0], [f"{y} 年\n（{runs[y]['n_players']} 人）" for y in (2025, 2026)], fontsize=11)
+        ax.set_ylim(-0.65, 1.5)
+        ax.set_xlim(-2.4, 1.4)
+        ax.set_xlabel("0 ＝ 差なし。左へ行くほど、年齢カーブありの外れが小さい（良い）", fontsize=10)
+        ax.set_title(title, fontsize=13)
+        for s in ("top", "right", "left"):
+            ax.spines[s].set_visible(False)
+    fig.suptitle("2 年続けて試した結果：年齢を考えると当たりやすく（2026 年）、昔からの方法との差は 2 年とも見分けられない", fontsize=14)
+    fig.text(0.01, 0.01, "予測の平均誤差の差（1 ポイント = wOBA .001）と 95% 区間。2 年分は合算していません。"
+             "出典: aging/runs/ の results.json（事前登録した判定ルール）", fontsize=8.5, color="#555555")
+    fig.tight_layout(rect=(0, 0.04, 1, 0.95))
+    fig.savefig(OUT26, dpi=110)
+    print(OUT26, OUT26.stat().st_size)
+
+
 if __name__ == "__main__":
     main()
+    two_seasons()
