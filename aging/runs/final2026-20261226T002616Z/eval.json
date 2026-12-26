@@ -1,0 +1,4112 @@
+[
+ {
+  "player_id": 500743,
+  "player_name": "Miguel Rojas",
+  "age": 37,
+  "pa": 252,
+  "target": -0.009944383875634955,
+  "marcel": -0.014567588527535369,
+  "last_obs": 1099,
+  "target_age_idx": 19
+ },
+ {
+  "player_id": 502671,
+  "player_name": "Paul Goldschmidt",
+  "age": 38,
+  "pa": 380,
+  "target": 0.013964616124365059,
+  "marcel": -0.0002245879161648645,
+  "last_obs": 1270,
+  "target_age_idx": 20
+ },
+ {
+  "player_id": 514888,
+  "player_name": "Jose Altuve",
+  "age": 36,
+  "pa": 573,
+  "target": -0.008886383875634951,
+  "marcel": 0.021779448980617122,
+  "last_obs": 1318,
+  "target_age_idx": 18
+ },
+ {
+  "player_id": 516782,
+  "player_name": "Starling Marte",
+  "age": 37,
+  "pa": 168,
+  "target": -0.04074938387563498,
+  "marcel": -0.010409102213899124,
+  "last_obs": 1358,
+  "target_age_idx": 19
+ },
+ {
+  "player_id": 518692,
+  "player_name": "Freddie Freeman",
+  "age": 36,
+  "pa": 657,
+  "target": 0.031331616124365025,
+  "marcel": 0.049507803392744465,
+  "last_obs": 1444,
+  "target_age_idx": 18
+ },
+ {
+  "player_id": 521692,
+  "player_name": "Salvador Perez",
+  "age": 36,
+  "pa": 627,
+  "target": -0.031536383875634955,
+  "marcel": -0.00345270717273094,
+  "last_obs": 1620,
+  "target_age_idx": 18
+ },
+ {
+  "player_id": 542303,
+  "player_name": "Marcell Ozuna",
+  "age": 35,
+  "pa": 280,
+  "target": -0.040842383875634936,
+  "marcel": 0.04014339895152086,
+  "last_obs": 1707,
+  "target_age_idx": 17
+ },
+ {
+  "player_id": 543309,
+  "player_name": "Kyle Higashioka",
+  "age": 36,
+  "pa": 186,
+  "target": -0.013344383875634969,
+  "marcel": -0.014205108268274425,
+  "last_obs": 1895,
+  "target_age_idx": 18
+ },
+ {
+  "player_id": 543510,
+  "player_name": "James McCann",
+  "age": 36,
+  "pa": 166,
+  "target": 0.015463616124365032,
+  "marcel": -0.016816757237056834,
+  "last_obs": 1948,
+  "target_age_idx": 18
+ },
+ {
+  "player_id": 543760,
+  "player_name": "Marcus Semien",
+  "age": 35,
+  "pa": 547,
+  "target": -0.04003938387563494,
+  "marcel": -0.0035051810576268716,
+  "last_obs": 1995,
+  "target_age_idx": 17
+ },
+ {
+  "player_id": 543807,
+  "player_name": "George Springer",
+  "age": 36,
+  "pa": 517,
+  "target": 0.004039616124365042,
+  "marcel": 0.02188958478703057,
+  "last_obs": 2018,
+  "target_age_idx": 18
+ },
+ {
+  "player_id": 543877,
+  "player_name": "Christian Vázquez",
+  "age": 35,
+  "pa": 266,
+  "target": -0.058366383875634975,
+  "marcel": -0.04897542754825135,
+  "last_obs": 2035,
+  "target_age_idx": 17
+ },
+ {
+  "player_id": 545121,
+  "player_name": "Ildemaro Vargas",
+  "age": 34,
+  "pa": 486,
+  "target": -0.021190383875634988,
+  "marcel": -0.025660730872128612,
+  "last_obs": 2073,
+  "target_age_idx": 16
+ },
+ {
+  "player_id": 545341,
+  "player_name": "Randal Grichuk",
+  "age": 34,
+  "pa": 280,
+  "target": 0.05332061612436506,
+  "marcel": 0.0056436700884417434,
+  "last_obs": 2090,
+  "target_age_idx": 16
+ },
+ {
+  "player_id": 545361,
+  "player_name": "Mike Trout",
+  "age": 34,
+  "pa": 634,
+  "target": 0.037678616124365016,
+  "marcel": 0.024490807386340352,
+  "last_obs": 2118,
+  "target_age_idx": 16
+ },
+ {
+  "player_id": 547180,
+  "player_name": "Bryce Harper",
+  "age": 33,
+  "pa": 693,
+  "target": 0.05885761612436502,
+  "marcel": 0.046853944885913656,
+  "last_obs": 2167,
+  "target_age_idx": 15
+ },
+ {
+  "player_id": 553869,
+  "player_name": "Elias Díaz",
+  "age": 35,
+  "pa": 237,
+  "target": -0.029750383875634945,
+  "marcel": -0.019618755120857645,
+  "last_obs": 2208,
+  "target_age_idx": 17
+ },
+ {
+  "player_id": 553993,
+  "player_name": "Eugenio Suárez",
+  "age": 34,
+  "pa": 498,
+  "target": 0.007314616124365014,
+  "marcel": 0.01356580011418207,
+  "last_obs": 2239,
+  "target_age_idx": 16
+ },
+ {
+  "player_id": 571448,
+  "player_name": "Nolan Arenado",
+  "age": 35,
+  "pa": 599,
+  "target": 0.03263261612436502,
+  "marcel": -0.009798271605633957,
+  "last_obs": 2322,
+  "target_age_idx": 17
+ },
+ {
+  "player_id": 571970,
+  "player_name": "Max Muncy",
+  "age": 35,
+  "pa": 561,
+  "target": 0.044805616124365066,
+  "marcel": 0.02812975470921303,
+  "last_obs": 2461,
+  "target_age_idx": 17
+ },
+ {
+  "player_id": 572233,
+  "player_name": "Christian Walker",
+  "age": 35,
+  "pa": 635,
+  "target": -0.0005643838756349551,
+  "marcel": 0.009137329691207119,
+  "last_obs": 2584,
+  "target_age_idx": 17
+ },
+ {
+  "player_id": 573262,
+  "player_name": "Mike Yastrzemski",
+  "age": 35,
+  "pa": 408,
+  "target": -0.010168383875634956,
+  "marcel": 0.0018772585294637434,
+  "last_obs": 2656,
+  "target_age_idx": 17
+ },
+ {
+  "player_id": 575929,
+  "player_name": "Willson Contreras",
+  "age": 34,
+  "pa": 535,
+  "target": 0.07456961612436502,
+  "marcel": 0.028311241459914538,
+  "last_obs": 2672,
+  "target_age_idx": 16
+ },
+ {
+  "player_id": 592206,
+  "player_name": "Nick Castellanos",
+  "age": 34,
+  "pa": 122,
+  "target": -0.07781438387563497,
+  "marcel": -0.0021359154427336713,
+  "last_obs": 2770,
+  "target_age_idx": 16
+ },
+ {
+  "player_id": 592450,
+  "player_name": "Aaron Judge",
+  "age": 34,
+  "pa": 285,
+  "target": 0.05520761612436503,
+  "marcel": 0.12023381599552246,
+  "last_obs": 2843,
+  "target_age_idx": 16
+ },
+ {
+  "player_id": 592518,
+  "player_name": "Manny Machado",
+  "age": 33,
+  "pa": 677,
+  "target": -0.006474383875634981,
+  "marcel": 0.01814241362391189,
+  "last_obs": 2854,
+  "target_age_idx": 15
+ },
+ {
+  "player_id": 592626,
+  "player_name": "Joc Pederson",
+  "age": 34,
+  "pa": 432,
+  "target": 0.03511361612436503,
+  "marcel": 0.013082711664644864,
+  "last_obs": 2886,
+  "target_age_idx": 16
+ },
+ {
+  "player_id": 592663,
+  "player_name": "J.T. Realmuto",
+  "age": 35,
+  "pa": 467,
+  "target": -0.04104338387563494,
+  "marcel": -0.003292283227759152,
+  "last_obs": 2904,
+  "target_age_idx": 17
+ },
+ {
+  "player_id": 592885,
+  "player_name": "Christian Yelich",
+  "age": 34,
+  "pa": 500,
+  "target": -0.011814383875634937,
+  "marcel": 0.029811363705479987,
+  "last_obs": 2974,
+  "target_age_idx": 16
+ },
+ {
+  "player_id": 593428,
+  "player_name": "Xander Bogaerts",
+  "age": 33,
+  "pa": 606,
+  "target": -0.01084538387563494,
+  "marcel": -2.0121121260763264e-05,
+  "last_obs": 2994,
+  "target_age_idx": 15
+ },
+ {
+  "player_id": 593871,
+  "player_name": "Jorge Polanco",
+  "age": 32,
+  "pa": 145,
+  "target": -0.12014238387563497,
+  "marcel": 0.008267903558180023,
+  "last_obs": 3037,
+  "target_age_idx": 14
+ },
+ {
+  "player_id": 595879,
+  "player_name": "Javier Báez",
+  "age": 33,
+  "pa": 196,
+  "target": -0.03914838387563496,
+  "marcel": -0.041682065031262594,
+  "last_obs": 3187,
+  "target_age_idx": 15
+ },
+ {
+  "player_id": 595978,
+  "player_name": "Austin Hedges",
+  "age": 33,
+  "pa": 247,
+  "target": -0.0035243838756349732,
+  "marcel": -0.06483809696383719,
+  "last_obs": 3221,
+  "target_age_idx": 15
+ },
+ {
+  "player_id": 596019,
+  "player_name": "Francisco Lindor",
+  "age": 32,
+  "pa": 469,
+  "target": 0.005681616124365019,
+  "marcel": 0.03166679867189065,
+  "last_obs": 3237,
+  "target_age_idx": 14
+ },
+ {
+  "player_id": 596115,
+  "player_name": "Trevor Story",
+  "age": 33,
+  "pa": 266,
+  "target": -0.04488638387563498,
+  "marcel": -0.00527289906350753,
+  "last_obs": 3271,
+  "target_age_idx": 15
+ },
+ {
+  "player_id": 596142,
+  "player_name": "Gary Sánchez",
+  "age": 33,
+  "pa": 275,
+  "target": 0.025835616124365024,
+  "marcel": -0.002577357084842913,
+  "last_obs": 3303,
+  "target_age_idx": 15
+ },
+ {
+  "player_id": 596146,
+  "player_name": "Max Kepler",
+  "age": 33,
+  "pa": 145,
+  "target": -0.06686738387563496,
+  "marcel": -0.004513187046295997,
+  "last_obs": 3324,
+  "target_age_idx": 15
+ },
+ {
+  "player_id": 602104,
+  "player_name": "Ramón Urías",
+  "age": 32,
+  "pa": 100,
+  "target": -0.051169383875634966,
+  "marcel": -0.008704656462568683,
+  "last_obs": 3418,
+  "target_age_idx": 14
+ },
+ {
+  "player_id": 605137,
+  "player_name": "Josh Bell",
+  "age": 33,
+  "pa": 631,
+  "target": 0.006990616124365023,
+  "marcel": 0.002697130025872907,
+  "last_obs": 3466,
+  "target_age_idx": 15
+ },
+ {
+  "player_id": 605141,
+  "player_name": "Mookie Betts",
+  "age": 33,
+  "pa": 528,
+  "target": 0.02190261612436506,
+  "marcel": 0.035609340859130145,
+  "last_obs": 3477,
+  "target_age_idx": 15
+ },
+ {
+  "player_id": 605170,
+  "player_name": "Victor Caratini",
+  "age": 32,
+  "pa": 382,
+  "target": -0.03179238387563493,
+  "marcel": 0.0015009773951304983,
+  "last_obs": 3486,
+  "target_age_idx": 14
+ },
+ {
+  "player_id": 606192,
+  "player_name": "Teoscar Hernández",
+  "age": 33,
+  "pa": 491,
+  "target": 0.01595261612436505,
+  "marcel": 0.011273944407976355,
+  "last_obs": 3624,
+  "target_age_idx": 15
+ },
+ {
+  "player_id": 606466,
+  "player_name": "Ketel Marte",
+  "age": 32,
+  "pa": 624,
+  "target": 0.007087616124365037,
+  "marcel": 0.05218575871092812,
+  "last_obs": 3646,
+  "target_age_idx": 14
+ },
+ {
+  "player_id": 607043,
+  "player_name": "Brandon Nimmo",
+  "age": 33,
+  "pa": 655,
+  "target": 0.0033726161243650132,
+  "marcel": 0.013593431685553714,
+  "last_obs": 3672,
+  "target_age_idx": 15
+ },
+ {
+  "player_id": 607208,
+  "player_name": "Trea Turner",
+  "age": 33,
+  "pa": 700,
+  "target": -0.018705383875634973,
+  "marcel": 0.023415720931054707,
+  "last_obs": 3694,
+  "target_age_idx": 15
+ },
+ {
+  "player_id": 608070,
+  "player_name": "José Ramírez",
+  "age": 33,
+  "pa": 544,
+  "target": -0.015030383875634934,
+  "marcel": 0.03431280232216327,
+  "last_obs": 3774,
+  "target_age_idx": 15
+ },
+ {
+  "player_id": 608324,
+  "player_name": "Alex Bregman",
+  "age": 32,
+  "pa": 702,
+  "target": 0.04052761612436506,
+  "marcel": 0.02416293715794765,
+  "last_obs": 3784,
+  "target_age_idx": 14
+ },
+ {
+  "player_id": 608348,
+  "player_name": "Carson Kelly",
+  "age": 31,
+  "pa": 425,
+  "target": 0.0035216161243650235,
+  "marcel": -0.0013609481067501927,
+  "last_obs": 3807,
+  "target_age_idx": 13
+ },
+ {
+  "player_id": 608369,
+  "player_name": "Corey Seager",
+  "age": 32,
+  "pa": 436,
+  "target": 0.0032976161243650215,
+  "marcel": 0.05162227461818891,
+  "last_obs": 3825,
+  "target_age_idx": 14
+ },
+ {
+  "player_id": 608701,
+  "player_name": "Rob Refsnyder",
+  "age": 35,
+  "pa": 129,
+  "target": -0.10911638387563496,
+  "marcel": 0.01871553873757048,
+  "last_obs": 3901,
+  "target_age_idx": 17
+ },
+ {
+  "player_id": 609280,
+  "player_name": "Miguel Andujar",
+  "age": 31,
+  "pa": 254,
+  "target": -0.002825383875634968,
+  "marcel": 0.013074047564432922,
+  "last_obs": 3928,
+  "target_age_idx": 13
+ },
+ {
+  "player_id": 620443,
+  "player_name": "Luis Torrens",
+  "age": 30,
+  "pa": 281,
+  "target": -0.012361383875634957,
+  "marcel": -0.020217701767410223,
+  "last_obs": 3961,
+  "target_age_idx": 12
+ },
+ {
+  "player_id": 621020,
+  "player_name": "Dansby Swanson",
+  "age": 32,
+  "pa": 486,
+  "target": -0.010934383875634945,
+  "marcel": -0.003769084388923316,
+  "last_obs": 3991,
+  "target_age_idx": 14
+ },
+ {
+  "player_id": 621043,
+  "player_name": "Carlos Correa",
+  "age": 31,
+  "pa": 141,
+  "target": 0.030610616124365053,
+  "marcel": 0.014358250117605997,
+  "last_obs": 4021,
+  "target_age_idx": 13
+ },
+ {
+  "player_id": 621438,
+  "player_name": "Tyrone Taylor",
+  "age": 32,
+  "pa": 241,
+  "target": 0.03871861612436506,
+  "marcel": -0.023359730031203174,
+  "last_obs": 4043,
+  "target_age_idx": 14
+ },
+ {
+  "player_id": 621439,
+  "player_name": "Byron Buxton",
+  "age": 32,
+  "pa": 408,
+  "target": 0.038196616124365035,
+  "marcel": 0.031255063111221115,
+  "last_obs": 4054,
+  "target_age_idx": 14
+ },
+ {
+  "player_id": 621493,
+  "player_name": "Taylor Ward",
+  "age": 32,
+  "pa": 607,
+  "target": -0.004306383875634978,
+  "marcel": 0.013505599669948631,
+  "last_obs": 4091,
+  "target_age_idx": 14
+ },
+ {
+  "player_id": 621566,
+  "player_name": "Matt Olson",
+  "age": 32,
+  "pa": 698,
+  "target": 0.03465961612436502,
+  "marcel": 0.045768323065207006,
+  "last_obs": 4146,
+  "target_age_idx": 14
+ },
+ {
+  "player_id": 622268,
+  "player_name": "Donovan Walton",
+  "age": 32,
+  "pa": 268,
+  "target": 0.039809616124365066,
+  "marcel": -0.014983911011757112,
+  "last_obs": 4181,
+  "target_age_idx": 14
+ },
+ {
+  "player_id": 622761,
+  "player_name": "Jorge Mateo",
+  "age": 31,
+  "pa": 221,
+  "target": -0.06872738387563496,
+  "marcel": -0.035244295548295,
+  "last_obs": 4223,
+  "target_age_idx": 13
+ },
+ {
+  "player_id": 623168,
+  "player_name": "Tyler Heineman",
+  "age": 35,
+  "pa": 200,
+  "target": -0.11178038387563496,
+  "marcel": 0.0031605040831027,
+  "last_obs": 4232,
+  "target_age_idx": 17
+ },
+ {
+  "player_id": 624413,
+  "player_name": "Pete Alonso",
+  "age": 31,
+  "pa": 700,
+  "target": 0.06282761612436505,
+  "marcel": 0.032872215637088975,
+  "last_obs": 4285,
+  "target_age_idx": 13
+ },
+ {
+  "player_id": 624424,
+  "player_name": "Michael Conforto",
+  "age": 33,
+  "pa": 314,
+  "target": 0.02706661612436506,
+  "marcel": -0.00874838817872764,
+  "last_obs": 4312,
+  "target_age_idx": 15
+ },
+ {
+  "player_id": 624428,
+  "player_name": "Adam Frazier",
+  "age": 34,
+  "pa": 147,
+  "target": -0.02369638387563494,
+  "marcel": -0.02268762384258527,
+  "last_obs": 4322,
+  "target_age_idx": 16
+ },
+ {
+  "player_id": 624431,
+  "player_name": "Jose Trevino",
+  "age": 33,
+  "pa": 156,
+  "target": -0.07625938387563497,
+  "marcel": -0.03285948277411155,
+  "last_obs": 4330,
+  "target_age_idx": 15
+ },
+ {
+  "player_id": 624585,
+  "player_name": "Jorge Soler",
+  "age": 34,
+  "pa": 361,
+  "target": -0.021836383875634968,
+  "marcel": 0.012270231808892917,
+  "last_obs": 4364,
+  "target_age_idx": 16
+ },
+ {
+  "player_id": 624641,
+  "player_name": "Edmundo Sosa",
+  "age": 30,
+  "pa": 250,
+  "target": -0.009001383875634983,
+  "marcel": 0.004732022257911472,
+  "last_obs": 4372,
+  "target_age_idx": 12
+ },
+ {
+  "player_id": 630105,
+  "player_name": "Jake Cronenworth",
+  "age": 32,
+  "pa": 425,
+  "target": -0.029806383875634945,
+  "marcel": 0.0017294954086033432,
+  "last_obs": 4403,
+  "target_age_idx": 14
+ },
+ {
+  "player_id": 640902,
+  "player_name": "Jhonny Pereda",
+  "age": 30,
+  "pa": 101,
+  "target": 0.02129161612436503,
+  "marcel": -0.013183065275853278,
+  "last_obs": 4446,
+  "target_age_idx": 12
+ },
+ {
+  "player_id": 641343,
+  "player_name": "Jake Bauers",
+  "age": 30,
+  "pa": 578,
+  "target": 0.06429861612436505,
+  "marcel": -0.004888793235803046,
+  "last_obs": 4465,
+  "target_age_idx": 12
+ },
+ {
+  "player_id": 641355,
+  "player_name": "Cody Bellinger",
+  "age": 30,
+  "pa": 562,
+  "target": 0.019730616124365052,
+  "marcel": 0.025758191530534935,
+  "last_obs": 4474,
+  "target_age_idx": 12
+ },
+ {
+  "player_id": 641487,
+  "player_name": "J.P. Crawford",
+  "age": 31,
+  "pa": 489,
+  "target": -0.00465938387563497,
+  "marcel": 0.005338491958608471,
+  "last_obs": 4499,
+  "target_age_idx": 13
+ },
+ {
+  "player_id": 641598,
+  "player_name": "Mitch Garver",
+  "age": 35,
+  "pa": 149,
+  "target": -0.038391383875634955,
+  "marcel": -0.01201077293481001,
+  "last_obs": 4551,
+  "target_age_idx": 17
+ },
+ {
+  "player_id": 641680,
+  "player_name": "Jonah Heim",
+  "age": 31,
+  "pa": 390,
+  "target": -0.04098038387563496,
+  "marcel": -0.028428664185009778,
+  "last_obs": 4573,
+  "target_age_idx": 13
+ },
+ {
+  "player_id": 641857,
+  "player_name": "Ryan McMahon",
+  "age": 31,
+  "pa": 360,
+  "target": -0.034322383875634965,
+  "marcel": -0.001269376465494798,
+  "last_obs": 4620,
+  "target_age_idx": 13
+ },
+ {
+  "player_id": 641933,
+  "player_name": "Tyler O'Neill",
+  "age": 31,
+  "pa": 260,
+  "target": -0.014521383875634952,
+  "marcel": 0.012647540341582109,
+  "last_obs": 4638,
+  "target_age_idx": 13
+ },
+ {
+  "player_id": 642086,
+  "player_name": "Dominic Smith",
+  "age": 31,
+  "pa": 300,
+  "target": -0.01199538387563498,
+  "marcel": -0.004303119706364156,
+  "last_obs": 4662,
+  "target_age_idx": 13
+ },
+ {
+  "player_id": 642201,
+  "player_name": "Eli White",
+  "age": 32,
+  "pa": 204,
+  "target": -0.016167383875634933,
+  "marcel": -0.015263236395937019,
+  "last_obs": 4707,
+  "target_age_idx": 14
+ },
+ {
+  "player_id": 642215,
+  "player_name": "Weston Wilson",
+  "age": 31,
+  "pa": 183,
+  "target": -0.047744383875634955,
+  "marcel": 0.0029407379932399613,
+  "last_obs": 4713,
+  "target_age_idx": 13
+ },
+ {
+  "player_id": 642350,
+  "player_name": "Jose Siri",
+  "age": 30,
+  "pa": 251,
+  "target": -0.008131383875634945,
+  "marcel": -0.024418919608817036,
+  "last_obs": 4727,
+  "target_age_idx": 12
+ },
+ {
+  "player_id": 642708,
+  "player_name": "Amed Rosario",
+  "age": 30,
+  "pa": 244,
+  "target": -0.019815383875634973,
+  "marcel": -0.009157577838620923,
+  "last_obs": 4746,
+  "target_age_idx": 12
+ },
+ {
+  "player_id": 642715,
+  "player_name": "Willy Adames",
+  "age": 30,
+  "pa": 505,
+  "target": -0.0057723838756349455,
+  "marcel": 0.00980800936518511,
+  "last_obs": 4754,
+  "target_age_idx": 12
+ },
+ {
+  "player_id": 643217,
+  "player_name": "Andrew Benintendi",
+  "age": 31,
+  "pa": 468,
+  "target": -0.005512383875634963,
+  "marcel": -0.008904186070955833,
+  "last_obs": 4790,
+  "target_age_idx": 13
+ },
+ {
+  "player_id": 643289,
+  "player_name": "Mauricio Dubón",
+  "age": 31,
+  "pa": 619,
+  "target": 0.00023561612436501234,
+  "marcel": -0.019467682387602603,
+  "last_obs": 4809,
+  "target_age_idx": 13
+ },
+ {
+  "player_id": 643376,
+  "player_name": "Danny Jansen",
+  "age": 31,
+  "pa": 227,
+  "target": -0.016270383875634953,
+  "marcel": -0.0013381199548068157,
+  "last_obs": 4820,
+  "target_age_idx": 13
+ },
+ {
+  "player_id": 643396,
+  "player_name": "Isiah Kiner-Falefa",
+  "age": 31,
+  "pa": 183,
+  "target": -0.026650383875634953,
+  "marcel": -0.022419426797912645,
+  "last_obs": 4837,
+  "target_age_idx": 13
+ },
+ {
+  "player_id": 643446,
+  "player_name": "Jeff McNeil",
+  "age": 34,
+  "pa": 520,
+  "target": -0.015203383875634968,
+  "marcel": -0.004203789113023992,
+  "last_obs": 4851,
+  "target_age_idx": 16
+ },
+ {
+  "player_id": 645277,
+  "player_name": "Ozzie Albies",
+  "age": 29,
+  "pa": 683,
+  "target": -0.018096383875634947,
+  "marcel": 0.0014284674823652477,
+  "last_obs": 4888,
+  "target_age_idx": 11
+ },
+ {
+  "player_id": 645302,
+  "player_name": "Victor Robles",
+  "age": 29,
+  "pa": 149,
+  "target": -0.03379938387563497,
+  "marcel": 0.01117515107757805,
+  "last_obs": 4897,
+  "target_age_idx": 11
+ },
+ {
+  "player_id": 646240,
+  "player_name": "Rafael Devers",
+  "age": 29,
+  "pa": 633,
+  "target": 0.050835616124365046,
+  "marcel": 0.04334862288680991,
+  "last_obs": 4922,
+  "target_age_idx": 11
+ },
+ {
+  "player_id": 647304,
+  "player_name": "Josh Naylor",
+  "age": 29,
+  "pa": 650,
+  "target": -0.019249383875634962,
+  "marcel": 0.026688999016466375,
+  "last_obs": 4929,
+  "target_age_idx": 11
+ },
+ {
+  "player_id": 650333,
+  "player_name": "Luis Arraez",
+  "age": 29,
+  "pa": 655,
+  "target": 0.01468561612436503,
+  "marcel": 0.014092636697847105,
+  "last_obs": 4964,
+  "target_age_idx": 11
+ },
+ {
+  "player_id": 650402,
+  "player_name": "Gleyber Torres",
+  "age": 29,
+  "pa": 420,
+  "target": 0.011589616124365043,
+  "marcel": 0.013252233973344185,
+  "last_obs": 4979,
+  "target_age_idx": 11
+ },
+ {
+  "player_id": 650489,
+  "player_name": "Willi Castro",
+  "age": 29,
+  "pa": 477,
+  "target": 0.013419616124365041,
+  "marcel": 0.00035485773639309937,
+  "last_obs": 4986,
+  "target_age_idx": 11
+ },
+ {
+  "player_id": 650490,
+  "player_name": "Yandy Díaz",
+  "age": 34,
+  "pa": 686,
+  "target": 0.03401761612436505,
+  "marcel": 0.0366686135812207,
+  "last_obs": 4995,
+  "target_age_idx": 16
+ },
+ {
+  "player_id": 650859,
+  "player_name": "Luis Rengifo",
+  "age": 29,
+  "pa": 354,
+  "target": -0.027797383875634962,
+  "marcel": -0.0071982153057337794,
+  "last_obs": 5012,
+  "target_age_idx": 11
+ },
+ {
+  "player_id": 655316,
+  "player_name": "Andruw Monasterio",
+  "age": 29,
+  "pa": 347,
+  "target": -0.022989383875634983,
+  "marcel": -0.009109955710685902,
+  "last_obs": 5020,
+  "target_age_idx": 11
+ },
+ {
+  "player_id": 656305,
+  "player_name": "Matt Chapman",
+  "age": 33,
+  "pa": 352,
+  "target": -0.007644383875634986,
+  "marcel": 0.015100064808108049,
+  "last_obs": 5051,
+  "target_age_idx": 15
+ },
+ {
+  "player_id": 656484,
+  "player_name": "Tristan Gray",
+  "age": 30,
+  "pa": 188,
+  "target": -0.054802383875634963,
+  "marcel": -0.012585267330922523,
+  "last_obs": 5077,
+  "target_age_idx": 12
+ },
+ {
+  "player_id": 656537,
+  "player_name": "Derek Hill",
+  "age": 30,
+  "pa": 216,
+  "target": 0.0019656161243650216,
+  "marcel": -0.022394163568899228,
+  "last_obs": 5094,
+  "target_age_idx": 12
+ },
+ {
+  "player_id": 656555,
+  "player_name": "Rhys Hoskins",
+  "age": 33,
+  "pa": 317,
+  "target": -0.011237383875634943,
+  "marcel": 0.0012865810722676452,
+  "last_obs": 5109,
+  "target_age_idx": 15
+ },
+ {
+  "player_id": 656716,
+  "player_name": "Zach McKinstry",
+  "age": 31,
+  "pa": 423,
+  "target": -0.05107938387563499,
+  "marcel": -0.008923125327833903,
+  "last_obs": 5137,
+  "target_age_idx": 13
+ },
+ {
+  "player_id": 656775,
+  "player_name": "Cedric Mullins",
+  "age": 31,
+  "pa": 502,
+  "target": -0.03555738387563495,
+  "marcel": -0.007470739487988098,
+  "last_obs": 5145,
+  "target_age_idx": 13
+ },
+ {
+  "player_id": 656811,
+  "player_name": "Ryan O'Hearn",
+  "age": 32,
+  "pa": 451,
+  "target": 0.020098616124365032,
+  "marcel": 0.01989825521761651,
+  "last_obs": 5153,
+  "target_age_idx": 14
+ },
+ {
+  "player_id": 656941,
+  "player_name": "Kyle Schwarber",
+  "age": 33,
+  "pa": 701,
+  "target": 0.05164161612436502,
+  "marcel": 0.04748900306005871,
+  "last_obs": 5175,
+  "target_age_idx": 15
+ },
+ {
+  "player_id": 656976,
+  "player_name": "Pavin Smith",
+  "age": 30,
+  "pa": 122,
+  "target": -0.06416738387563498,
+  "marcel": 0.01799037251058422,
+  "last_obs": 5181,
+  "target_age_idx": 12
+ },
+ {
+  "player_id": 657041,
+  "player_name": "Lane Thomas",
+  "age": 30,
+  "pa": 374,
+  "target": -0.0036603838756349427,
+  "marcel": -0.005275184670027966,
+  "last_obs": 5189,
+  "target_age_idx": 12
+ },
+ {
+  "player_id": 657136,
+  "player_name": "Connor Wong",
+  "age": 30,
+  "pa": 238,
+  "target": -0.021731383875634946,
+  "marcel": -0.014277340734723365,
+  "last_obs": 5214,
+  "target_age_idx": 12
+ },
+ {
+  "player_id": 657656,
+  "player_name": "Ramón Laureano",
+  "age": 31,
+  "pa": 206,
+  "target": -0.024601383875634986,
+  "marcel": 0.017275775828960116,
+  "last_obs": 5244,
+  "target_age_idx": 13
+ },
+ {
+  "player_id": 657757,
+  "player_name": "Gavin Sheets",
+  "age": 30,
+  "pa": 419,
+  "target": -0.001256383875634981,
+  "marcel": -0.01114345380102788,
+  "last_obs": 5251,
+  "target_age_idx": 12
+ },
+ {
+  "player_id": 660162,
+  "player_name": "Yoán Moncada",
+  "age": 31,
+  "pa": 130,
+  "target": -0.03505538387563495,
+  "marcel": 0.007865801397977656,
+  "last_obs": 5269,
+  "target_age_idx": 13
+ },
+ {
+  "player_id": 660271,
+  "player_name": "Shohei Ohtani",
+  "age": 31,
+  "pa": 618,
+  "target": 0.060129616124365015,
+  "marcel": 0.09582445335162171,
+  "last_obs": 5277,
+  "target_age_idx": 13
+ },
+ {
+  "player_id": 660670,
+  "player_name": "Ronald Acuña Jr.",
+  "age": 28,
+  "pa": 469,
+  "target": 0.03135261612436502,
+  "marcel": 0.07092792672127585,
+  "last_obs": 5304,
+  "target_age_idx": 10
+ },
+ {
+  "player_id": 660688,
+  "player_name": "Keibert Ruiz",
+  "age": 27,
+  "pa": 354,
+  "target": 0.012054616124365036,
+  "marcel": -0.022893062557742982,
+  "last_obs": 5310,
+  "target_age_idx": 9
+ },
+ {
+  "player_id": 660821,
+  "player_name": "Jesús Sánchez",
+  "age": 28,
+  "pa": 315,
+  "target": -0.00507338387563494,
+  "marcel": 0.0035343353657197873,
+  "last_obs": 5328,
+  "target_age_idx": 10
+ },
+ {
+  "player_id": 660844,
+  "player_name": "Leo Rivas",
+  "age": 28,
+  "pa": 148,
+  "target": -0.09160938387563497,
+  "marcel": 0.002634481539937117,
+  "last_obs": 5332,
+  "target_age_idx": 10
+ },
+ {
+  "player_id": 661388,
+  "player_name": "William Contreras",
+  "age": 28,
+  "pa": 640,
+  "target": 0.013413616124365035,
+  "marcel": 0.031241930114604466,
+  "last_obs": 5338,
+  "target_age_idx": 10
+ },
+ {
+  "player_id": 662139,
+  "player_name": "Daulton Varsho",
+  "age": 29,
+  "pa": 526,
+  "target": -0.035597383875634936,
+  "marcel": -0.0021994848744646966,
+  "last_obs": 5347,
+  "target_age_idx": 11
+ },
+ {
+  "player_id": 663330,
+  "player_name": "Jahmai Jones",
+  "age": 28,
+  "pa": 181,
+  "target": -0.017787383875634943,
+  "marcel": 0.029996265728073568,
+  "last_obs": 5352,
+  "target_age_idx": 10
+ },
+ {
+  "player_id": 663368,
+  "player_name": "Blake Perkins",
+  "age": 29,
+  "pa": 101,
+  "target": -0.08079938387563496,
+  "marcel": -0.01584800425011501,
+  "last_obs": 5355,
+  "target_age_idx": 11
+ },
+ {
+  "player_id": 663457,
+  "player_name": "Lars Nootbaar",
+  "age": 28,
+  "pa": 334,
+  "target": 0.004085616124365032,
+  "marcel": 0.008294916877581715,
+  "last_obs": 5361,
+  "target_age_idx": 10
+ },
+ {
+  "player_id": 663538,
+  "player_name": "Nico Hoerner",
+  "age": 29,
+  "pa": 689,
+  "target": -0.018970383875634933,
+  "marcel": 0.00559976194644185,
+  "last_obs": 5374,
+  "target_age_idx": 11
+ },
+ {
+  "player_id": 663586,
+  "player_name": "Austin Riley",
+  "age": 29,
+  "pa": 630,
+  "target": -0.026345383875634953,
+  "marcel": 0.021331324427907083,
+  "last_obs": 5384,
+  "target_age_idx": 11
+ },
+ {
+  "player_id": 663604,
+  "player_name": "Brandon Lockridge",
+  "age": 29,
+  "pa": 113,
+  "target": -0.008724383875634956,
+  "marcel": -0.023428363194825774,
+  "last_obs": 5386,
+  "target_age_idx": 11
+ },
+ {
+  "player_id": 663616,
+  "player_name": "Trevor Larnach",
+  "age": 29,
+  "pa": 433,
+  "target": 0.03078161612436503,
+  "marcel": 0.007578088133761207,
+  "last_obs": 5399,
+  "target_age_idx": 11
+ },
+ {
+  "player_id": 663647,
+  "player_name": "Ke'Bryan Hayes",
+  "age": 29,
+  "pa": 242,
+  "target": -0.12523138387563496,
+  "marcel": -0.02938687871274931,
+  "last_obs": 5415,
+  "target_age_idx": 11
+ },
+ {
+  "player_id": 663656,
+  "player_name": "Kyle Tucker",
+  "age": 29,
+  "pa": 627,
+  "target": 0.001768616124365019,
+  "marcel": 0.05346801775137011,
+  "last_obs": 5423,
+  "target_age_idx": 11
+ },
+ {
+  "player_id": 663698,
+  "player_name": "Joey Bart",
+  "age": 29,
+  "pa": 128,
+  "target": -0.017918383875634936,
+  "marcel": 0.005759272582294861,
+  "last_obs": 5439,
+  "target_age_idx": 11
+ },
+ {
+  "player_id": 663728,
+  "player_name": "Cal Raleigh",
+  "age": 29,
+  "pa": 530,
+  "target": -0.019646383875634943,
+  "marcel": 0.036054605764928915,
+  "last_obs": 5444,
+  "target_age_idx": 11
+ },
+ {
+  "player_id": 663743,
+  "player_name": "Nick Fortes",
+  "age": 29,
+  "pa": 323,
+  "target": -0.015404383875634975,
+  "marcel": -0.03724514326983386,
+  "last_obs": 5451,
+  "target_age_idx": 11
+ },
+ {
+  "player_id": 663757,
+  "player_name": "Trent Grisham",
+  "age": 29,
+  "pa": 484,
+  "target": -0.00531538387563496,
+  "marcel": 0.010844490670794849,
+  "last_obs": 5458,
+  "target_age_idx": 11
+ },
+ {
+  "player_id": 663837,
+  "player_name": "Matt Vierling",
+  "age": 29,
+  "pa": 291,
+  "target": -0.057911383875634936,
+  "marcel": -0.0013069876203130604,
+  "last_obs": 5466,
+  "target_age_idx": 11
+ },
+ {
+  "player_id": 663886,
+  "player_name": "Tyler Stephenson",
+  "age": 29,
+  "pa": 468,
+  "target": 0.003471616124365029,
+  "marcel": 0.007677057145135169,
+  "last_obs": 5480,
+  "target_age_idx": 11
+ },
+ {
+  "player_id": 663968,
+  "player_name": "Jake Mangum",
+  "age": 30,
+  "pa": 479,
+  "target": -0.006503383875634983,
+  "marcel": -0.004536538485242769,
+  "last_obs": 5502,
+  "target_age_idx": 12
+ },
+ {
+  "player_id": 663993,
+  "player_name": "Nathaniel Lowe",
+  "age": 30,
+  "pa": 429,
+  "target": 0.012212616124365028,
+  "marcel": 0.007439770881431773,
+  "last_obs": 5509,
+  "target_age_idx": 12
+ },
+ {
+  "player_id": 664023,
+  "player_name": "Ian Happ",
+  "age": 31,
+  "pa": 636,
+  "target": 0.008680616124365048,
+  "marcel": 0.020123290927938464,
+  "last_obs": 5519,
+  "target_age_idx": 13
+ },
+ {
+  "player_id": 664034,
+  "player_name": "Ty France",
+  "age": 31,
+  "pa": 500,
+  "target": 0.056541616124365035,
+  "marcel": -0.010160477769852627,
+  "last_obs": 5529,
+  "target_age_idx": 13
+ },
+ {
+  "player_id": 664040,
+  "player_name": "Brandon Lowe",
+  "age": 31,
+  "pa": 656,
+  "target": 0.03798661612436505,
+  "marcel": 0.015325236617447335,
+  "last_obs": 5537,
+  "target_age_idx": 13
+ },
+ {
+  "player_id": 664056,
+  "player_name": "Harrison Bader",
+  "age": 32,
+  "pa": 111,
+  "target": -0.07795138387563497,
+  "marcel": -0.004239807706978516,
+  "last_obs": 5550,
+  "target_age_idx": 14
+ },
+ {
+  "player_id": 664702,
+  "player_name": "Myles Straw",
+  "age": 31,
+  "pa": 330,
+  "target": -0.028005383875634948,
+  "marcel": -0.025205665313820125,
+  "last_obs": 5610,
+  "target_age_idx": 13
+ },
+ {
+  "player_id": 664728,
+  "player_name": "Kyle Isbel",
+  "age": 29,
+  "pa": 323,
+  "target": -0.05394738387563497,
+  "marcel": -0.021166468744150513,
+  "last_obs": 5615,
+  "target_age_idx": 11
+ },
+ {
+  "player_id": 664761,
+  "player_name": "Alec Bohm",
+  "age": 29,
+  "pa": 629,
+  "target": -0.007887383875634979,
+  "marcel": 0.013038322738451014,
+  "last_obs": 5623,
+  "target_age_idx": 11
+ },
+ {
+  "player_id": 664770,
+  "player_name": "Nathan Lukes",
+  "age": 31,
+  "pa": 450,
+  "target": 0.0003106161243650596,
+  "marcel": 0.0028909670973099044,
+  "last_obs": 5626,
+  "target_age_idx": 13
+ },
+ {
+  "player_id": 664774,
+  "player_name": "LaMonte Wade Jr.",
+  "age": 32,
+  "pa": 146,
+  "target": -0.02000338387563494,
+  "marcel": -0.0025019354555090856,
+  "last_obs": 5633,
+  "target_age_idx": 14
+ },
+ {
+  "player_id": 664954,
+  "player_name": "Brett Sullivan",
+  "age": 32,
+  "pa": 237,
+  "target": -0.031001383875634947,
+  "marcel": -0.020401597977880714,
+  "last_obs": 5661,
+  "target_age_idx": 14
+ },
+ {
+  "player_id": 664983,
+  "player_name": "Jake McCarthy",
+  "age": 28,
+  "pa": 596,
+  "target": 0.03217061612436506,
+  "marcel": -0.008265623571246161,
+  "last_obs": 5666,
+  "target_age_idx": 10
+ },
+ {
+  "player_id": 665019,
+  "player_name": "Kody Clemens",
+  "age": 30,
+  "pa": 583,
+  "target": 0.010176616124365045,
+  "marcel": -0.009182319566265529,
+  "last_obs": 5670,
+  "target_age_idx": 12
+ },
+ {
+  "player_id": 665052,
+  "player_name": "Griffin Conine",
+  "age": 28,
+  "pa": 323,
+  "target": 0.052453616124365054,
+  "marcel": 0.007798020254701055,
+  "last_obs": 5672,
+  "target_age_idx": 10
+ },
+ {
+  "player_id": 665161,
+  "player_name": "Jeremy Peña",
+  "age": 28,
+  "pa": 483,
+  "target": 0.030726616124365058,
+  "marcel": 0.014445905305588924,
+  "last_obs": 5689,
+  "target_age_idx": 10
+ },
+ {
+  "player_id": 665487,
+  "player_name": "Fernando Tatis Jr.",
+  "age": 27,
+  "pa": 704,
+  "target": 0.041834616124365065,
+  "marcel": 0.034092295230027936,
+  "last_obs": 5697,
+  "target_age_idx": 9
+ },
+ {
+  "player_id": 665489,
+  "player_name": "Vladimir Guerrero Jr.",
+  "age": 27,
+  "pa": 609,
+  "target": -0.01097738387563496,
+  "marcel": 0.0538370144599295,
+  "last_obs": 5704,
+  "target_age_idx": 9
+ },
+ {
+  "player_id": 665742,
+  "player_name": "Juan Soto",
+  "age": 27,
+  "pa": 482,
+  "target": 0.06863061612436505,
+  "marcel": 0.08176289069860954,
+  "last_obs": 5722,
+  "target_age_idx": 9
+ },
+ {
+  "player_id": 665750,
+  "player_name": "Leody Taveras",
+  "age": 27,
+  "pa": 482,
+  "target": -0.03475838387563496,
+  "marcel": -0.020051818287326106,
+  "last_obs": 5728,
+  "target_age_idx": 9
+ },
+ {
+  "player_id": 665804,
+  "player_name": "Miguel Amaya",
+  "age": 27,
+  "pa": 254,
+  "target": 0.00714561612436504,
+  "marcel": -0.0035810053440289424,
+  "last_obs": 5732,
+  "target_age_idx": 9
+ },
+ {
+  "player_id": 665833,
+  "player_name": "Oneil Cruz",
+  "age": 27,
+  "pa": 419,
+  "target": 0.05477361612436504,
+  "marcel": 0.004087931477604501,
+  "last_obs": 5741,
+  "target_age_idx": 9
+ },
+ {
+  "player_id": 665862,
+  "player_name": "Jazz Chisholm Jr.",
+  "age": 28,
+  "pa": 532,
+  "target": -0.004793383875634938,
+  "marcel": 0.02141271490928276,
+  "last_obs": 5754,
+  "target_age_idx": 10
+ },
+ {
+  "player_id": 665877,
+  "player_name": "José Fermín",
+  "age": 27,
+  "pa": 370,
+  "target": -0.021944383875634965,
+  "marcel": -0.009131168870713302,
+  "last_obs": 5757,
+  "target_age_idx": 9
+ },
+ {
+  "player_id": 665923,
+  "player_name": "Esteury Ruiz",
+  "age": 27,
+  "pa": 255,
+  "target": 0.0009236161243650343,
+  "marcel": -0.014850299792381227,
+  "last_obs": 5762,
+  "target_age_idx": 9
+ },
+ {
+  "player_id": 665926,
+  "player_name": "Andrés Giménez",
+  "age": 27,
+  "pa": 508,
+  "target": -0.030620383875634982,
+  "marcel": -0.019580329096260896,
+  "last_obs": 5768,
+  "target_age_idx": 9
+ },
+ {
+  "player_id": 665953,
+  "player_name": "Andrés Chaparro",
+  "age": 27,
+  "pa": 228,
+  "target": 0.06642661612436501,
+  "marcel": -0.013480250212421274,
+  "last_obs": 5771,
+  "target_age_idx": 9
+ },
+ {
+  "player_id": 665966,
+  "player_name": "Carlos Narváez",
+  "age": 27,
+  "pa": 285,
+  "target": -0.09771738387563497,
+  "marcel": 0.004315552278323642,
+  "last_obs": 5773,
+  "target_age_idx": 9
+ },
+ {
+  "player_id": 666018,
+  "player_name": "Jonathan Aranda",
+  "age": 28,
+  "pa": 668,
+  "target": 0.031207616124365012,
+  "marcel": 0.03711070553496515,
+  "last_obs": 5777,
+  "target_age_idx": 10
+ },
+ {
+  "player_id": 666023,
+  "player_name": "Freddy Fermin",
+  "age": 31,
+  "pa": 265,
+  "target": -0.051842383875634945,
+  "marcel": -0.013715255802003667,
+  "last_obs": 5781,
+  "target_age_idx": 13
+ },
+ {
+  "player_id": 666126,
+  "player_name": "Carlos Cortes",
+  "age": 29,
+  "pa": 381,
+  "target": -0.0012953838756349367,
+  "marcel": 0.01458877288743371,
+  "last_obs": 5782,
+  "target_age_idx": 11
+ },
+ {
+  "player_id": 666139,
+  "player_name": "Josh Lowe",
+  "age": 28,
+  "pa": 343,
+  "target": -0.03758538387563498,
+  "marcel": -0.0024529991469312007,
+  "last_obs": 5799,
+  "target_age_idx": 10
+ },
+ {
+  "player_id": 666152,
+  "player_name": "David Hamilton",
+  "age": 28,
+  "pa": 387,
+  "target": -0.023477383875634972,
+  "marcel": -0.017943203475239367,
+  "last_obs": 5808,
+  "target_age_idx": 10
+ },
+ {
+  "player_id": 666160,
+  "player_name": "Mickey Moniak",
+  "age": 28,
+  "pa": 436,
+  "target": 0.005176616124365041,
+  "marcel": 0.010102944350133314,
+  "last_obs": 5820,
+  "target_age_idx": 10
+ },
+ {
+  "player_id": 666176,
+  "player_name": "Jo Adell",
+  "age": 27,
+  "pa": 660,
+  "target": -0.009464383875634974,
+  "marcel": 0.008169707268128379,
+  "last_obs": 5834,
+  "target_age_idx": 9
+ },
+ {
+  "player_id": 666181,
+  "player_name": "Will Benson",
+  "age": 28,
+  "pa": 114,
+  "target": -0.02602838387563494,
+  "marcel": 0.00038992629916922983,
+  "last_obs": 5840,
+  "target_age_idx": 10
+ },
+ {
+  "player_id": 666182,
+  "player_name": "Bo Bichette",
+  "age": 28,
+  "pa": 696,
+  "target": -0.007508383875634961,
+  "marcel": 0.021150778883452293,
+  "last_obs": 5847,
+  "target_age_idx": 10
+ },
+ {
+  "player_id": 666211,
+  "player_name": "Taylor Trammell",
+  "age": 28,
+  "pa": 289,
+  "target": -0.03598038387563496,
+  "marcel": -0.01315353116525525,
+  "last_obs": 5865,
+  "target_age_idx": 10
+ },
+ {
+  "player_id": 666397,
+  "player_name": "Edouard Julien",
+  "age": 27,
+  "pa": 276,
+  "target": -0.029806383875634945,
+  "marcel": 0.0017156634221786038,
+  "last_obs": 5873,
+  "target_age_idx": 9
+ },
+ {
+  "player_id": 666624,
+  "player_name": "Christopher Morel",
+  "age": 27,
+  "pa": 105,
+  "target": -0.10026038387563496,
+  "marcel": -0.005227769501876867,
+  "last_obs": 5882,
+  "target_age_idx": 9
+ },
+ {
+  "player_id": 666969,
+  "player_name": "Adolis García",
+  "age": 33,
+  "pa": 259,
+  "target": -0.04835038387563495,
+  "marcel": -0.008901580367033313,
+  "last_obs": 5906,
+  "target_age_idx": 15
+ },
+ {
+  "player_id": 666971,
+  "player_name": "Lourdes Gurriel Jr.",
+  "age": 32,
+  "pa": 201,
+  "target": -0.07354038387563497,
+  "marcel": 0.0019539059227484112,
+  "last_obs": 5914,
+  "target_age_idx": 14
+ },
+ {
+  "player_id": 667472,
+  "player_name": "Dane Myers",
+  "age": 30,
+  "pa": 334,
+  "target": 0.0073656161243650375,
+  "marcel": -0.01843761780277353,
+  "last_obs": 5921,
+  "target_age_idx": 12
+ },
+ {
+  "player_id": 667670,
+  "player_name": "Brent Rooker",
+  "age": 31,
+  "pa": 203,
+  "target": -0.023588383875634944,
+  "marcel": 0.04059980905084881,
+  "last_obs": 5927,
+  "target_age_idx": 13
+ },
+ {
+  "player_id": 668227,
+  "player_name": "Randy Arozarena",
+  "age": 31,
+  "pa": 670,
+  "target": 0.062108616124365024,
+  "marcel": 0.014113133805094269,
+  "last_obs": 5936,
+  "target_age_idx": 13
+ },
+ {
+  "player_id": 668670,
+  "player_name": "Jake Rogers",
+  "age": 31,
+  "pa": 171,
+  "target": -0.05706538387563498,
+  "marcel": -0.02456360487690684,
+  "last_obs": 5947,
+  "target_age_idx": 13
+ },
+ {
+  "player_id": 668709,
+  "player_name": "JJ Bleday",
+  "age": 28,
+  "pa": 545,
+  "target": 0.009949616124365013,
+  "marcel": 0.003929570876254562,
+  "last_obs": 5951,
+  "target_age_idx": 10
+ },
+ {
+  "player_id": 668715,
+  "player_name": "Spencer Steer",
+  "age": 28,
+  "pa": 384,
+  "target": 0.009077616124365029,
+  "marcel": 0.013136434546145215,
+  "last_obs": 5955,
+  "target_age_idx": 10
+ },
+ {
+  "player_id": 668723,
+  "player_name": "Ryan Vilade",
+  "age": 27,
+  "pa": 278,
+  "target": 0.010348616124365051,
+  "marcel": -0.019458445473377217,
+  "last_obs": 5960,
+  "target_age_idx": 9
+ },
+ {
+  "player_id": 668804,
+  "player_name": "Bryan Reynolds",
+  "age": 31,
+  "pa": 699,
+  "target": 0.03282361612436502,
+  "marcel": 0.012444223986601222,
+  "last_obs": 5982,
+  "target_age_idx": 13
+ },
+ {
+  "player_id": 668885,
+  "player_name": "Austin Martin",
+  "age": 27,
+  "pa": 358,
+  "target": -0.013438383875634952,
+  "marcel": 0.005263668372049057,
+  "last_obs": 5991,
+  "target_age_idx": 9
+ },
+ {
+  "player_id": 668901,
+  "player_name": "Mark Vientos",
+  "age": 26,
+  "pa": 295,
+  "target": -0.033546383875634966,
+  "marcel": 0.009918644257491227,
+  "last_obs": 5995,
+  "target_age_idx": 8
+ },
+ {
+  "player_id": 668904,
+  "player_name": "Royce Lewis",
+  "age": 27,
+  "pa": 509,
+  "target": -0.024099383875634983,
+  "marcel": 0.007473336549210674,
+  "last_obs": 5999,
+  "target_age_idx": 9
+ },
+ {
+  "player_id": 668930,
+  "player_name": "Brice Turang",
+  "age": 26,
+  "pa": 680,
+  "target": 0.04153261612436504,
+  "marcel": 0.004864780301803595,
+  "last_obs": 6002,
+  "target_age_idx": 8
+ },
+ {
+  "player_id": 668939,
+  "player_name": "Adley Rutschman",
+  "age": 28,
+  "pa": 410,
+  "target": 0.006644616124365066,
+  "marcel": 0.006820634588967034,
+  "last_obs": 6006,
+  "target_age_idx": 10
+ },
+ {
+  "player_id": 668942,
+  "player_name": "Josh Rojas",
+  "age": 32,
+  "pa": 115,
+  "target": -0.05634338387563498,
+  "marcel": -0.03500024661360007,
+  "last_obs": 6013,
+  "target_age_idx": 14
+ },
+ {
+  "player_id": 668952,
+  "player_name": "Ryan Kreidler",
+  "age": 28,
+  "pa": 267,
+  "target": -0.02305838387563497,
+  "marcel": -0.04601549187593207,
+  "last_obs": 6017,
+  "target_age_idx": 10
+ },
+ {
+  "player_id": 669003,
+  "player_name": "Garrett Mitchell",
+  "age": 27,
+  "pa": 531,
+  "target": 0.02377061612436504,
+  "marcel": 0.01050042115571237,
+  "last_obs": 6022,
+  "target_age_idx": 9
+ },
+ {
+  "player_id": 669004,
+  "player_name": "MJ Melendez",
+  "age": 27,
+  "pa": 144,
+  "target": -0.014391383875634933,
+  "marcel": -0.016025511611880816,
+  "last_obs": 6026,
+  "target_age_idx": 9
+ },
+ {
+  "player_id": 669016,
+  "player_name": "Brandon Marsh",
+  "age": 28,
+  "pa": 568,
+  "target": -0.008427383875634964,
+  "marcel": 0.023312003095600498,
+  "last_obs": 6033,
+  "target_age_idx": 10
+ },
+ {
+  "player_id": 669065,
+  "player_name": "Kyle Stowers",
+  "age": 28,
+  "pa": 512,
+  "target": 0.024591616124365057,
+  "marcel": 0.026771701985463248,
+  "last_obs": 6039,
+  "target_age_idx": 10
+ },
+ {
+  "player_id": 669127,
+  "player_name": "Shea Langeliers",
+  "age": 28,
+  "pa": 467,
+  "target": 0.030580616124365023,
+  "marcel": 0.015712951187100865,
+  "last_obs": 6048,
+  "target_age_idx": 10
+ },
+ {
+  "player_id": 669134,
+  "player_name": "Luis Campusano",
+  "age": 27,
+  "pa": 248,
+  "target": 0.036825616124365024,
+  "marcel": -0.006783401611631823,
+  "last_obs": 6054,
+  "target_age_idx": 9
+ },
+ {
+  "player_id": 669221,
+  "player_name": "Sean Murphy",
+  "age": 31,
+  "pa": 121,
+  "target": -0.06478438387563495,
+  "marcel": 0.0028588418553468498,
+  "last_obs": 6067,
+  "target_age_idx": 13
+ },
+ {
+  "player_id": 669224,
+  "player_name": "Austin Wells",
+  "age": 26,
+  "pa": 388,
+  "target": -0.03504638387563497,
+  "marcel": 0.002031540575973767,
+  "last_obs": 6076,
+  "target_age_idx": 8
+ },
+ {
+  "player_id": 669236,
+  "player_name": "Jeremiah Jackson",
+  "age": 26,
+  "pa": 293,
+  "target": -0.05239438387563494,
+  "marcel": 0.015520527937527895,
+  "last_obs": 6079,
+  "target_age_idx": 8
+ },
+ {
+  "player_id": 669242,
+  "player_name": "Tommy Edman",
+  "age": 31,
+  "pa": 331,
+  "target": 0.0031046161243650228,
+  "marcel": -0.016361042599687015,
+  "last_obs": 6086,
+  "target_age_idx": 13
+ },
+ {
+  "player_id": 669257,
+  "player_name": "Will Smith",
+  "age": 31,
+  "pa": 276,
+  "target": 0.028374616124365037,
+  "marcel": 0.03170180010804291,
+  "last_obs": 6098,
+  "target_age_idx": 13
+ },
+ {
+  "player_id": 669357,
+  "player_name": "Nolan Gorman",
+  "age": 26,
+  "pa": 302,
+  "target": -0.056663383875634965,
+  "marcel": -0.0006246509335410821,
+  "last_obs": 6126,
+  "target_age_idx": 8
+ },
+ {
+  "player_id": 669364,
+  "player_name": "Xavier Edwards",
+  "age": 26,
+  "pa": 595,
+  "target": 0.008856616124365058,
+  "marcel": 0.012388949576760566,
+  "last_obs": 6129,
+  "target_age_idx": 8
+ },
+ {
+  "player_id": 669392,
+  "player_name": "Samad Taylor",
+  "age": 27,
+  "pa": 175,
+  "target": 0.03962661612436502,
+  "marcel": -0.011926981045025042,
+  "last_obs": 6142,
+  "target_age_idx": 9
+ },
+ {
+  "player_id": 669394,
+  "player_name": "Jake Burger",
+  "age": 30,
+  "pa": 620,
+  "target": -0.0001743838756349536,
+  "marcel": 0.006157874954182796,
+  "last_obs": 6147,
+  "target_age_idx": 12
+ },
+ {
+  "player_id": 669397,
+  "player_name": "Nick Allen",
+  "age": 27,
+  "pa": 162,
+  "target": -0.0001583838756349376,
+  "marcel": -0.05185922209720728,
+  "last_obs": 6151,
+  "target_age_idx": 9
+ },
+ {
+  "player_id": 669477,
+  "player_name": "Casey Schmitt",
+  "age": 27,
+  "pa": 409,
+  "target": 0.01916261612436504,
+  "marcel": -0.010141153634796507,
+  "last_obs": 6159,
+  "target_age_idx": 9
+ },
+ {
+  "player_id": 669701,
+  "player_name": "Josh Smith",
+  "age": 28,
+  "pa": 243,
+  "target": -0.04122738387563496,
+  "marcel": 0.0021937661077062187,
+  "last_obs": 6165,
+  "target_age_idx": 10
+ },
+ {
+  "player_id": 669707,
+  "player_name": "Jared Triolo",
+  "age": 28,
+  "pa": 362,
+  "target": -0.03800038387563498,
+  "marcel": -0.012106357074438745,
+  "last_obs": 6168,
+  "target_age_idx": 10
+ },
+ {
+  "player_id": 669720,
+  "player_name": "Austin Hays",
+  "age": 30,
+  "pa": 105,
+  "target": -0.013050383875634952,
+  "marcel": 0.005874414267685146,
+  "last_obs": 6177,
+  "target_age_idx": 12
+ },
+ {
+  "player_id": 669743,
+  "player_name": "Alex Call",
+  "age": 31,
+  "pa": 195,
+  "target": -0.011333383875634984,
+  "marcel": 0.0035949959959956646,
+  "last_obs": 6186,
+  "target_age_idx": 13
+ },
+ {
+  "player_id": 670032,
+  "player_name": "Nicky Lopez",
+  "age": 31,
+  "pa": 270,
+  "target": -0.03024438387563494,
+  "marcel": -0.03030534909994259,
+  "last_obs": 6197,
+  "target_age_idx": 13
+ },
+ {
+  "player_id": 670042,
+  "player_name": "Luke Raley",
+  "age": 31,
+  "pa": 287,
+  "target": -0.003611383875634977,
+  "marcel": 0.011055278443549754,
+  "last_obs": 6202,
+  "target_age_idx": 13
+ },
+ {
+  "player_id": 670231,
+  "player_name": "John Rave",
+  "age": 28,
+  "pa": 161,
+  "target": 0.009857616124365032,
+  "marcel": -0.017873425095667916,
+  "last_obs": 6223,
+  "target_age_idx": 10
+ },
+ {
+  "player_id": 670242,
+  "player_name": "Matt Wallner",
+  "age": 28,
+  "pa": 135,
+  "target": -0.06320638387563499,
+  "marcel": 0.035176526828279264,
+  "last_obs": 6227,
+  "target_age_idx": 10
+ },
+ {
+  "player_id": 670541,
+  "player_name": "Yordan Alvarez",
+  "age": 29,
+  "pa": 692,
+  "target": 0.11217961612436506,
+  "marcel": 0.06443055732529834,
+  "last_obs": 6244,
+  "target_age_idx": 11
+ },
+ {
+  "player_id": 670623,
+  "player_name": "Isaac Paredes",
+  "age": 27,
+  "pa": 659,
+  "target": 0.03866161612436503,
+  "marcel": 0.030921409788850385,
+  "last_obs": 6250,
+  "target_age_idx": 9
+ },
+ {
+  "player_id": 670764,
+  "player_name": "Taylor Walls",
+  "age": 29,
+  "pa": 433,
+  "target": -0.03846938387563498,
+  "marcel": -0.03612305182939157,
+  "last_obs": 6260,
+  "target_age_idx": 11
+ },
+ {
+  "player_id": 670770,
+  "player_name": "TJ Friedl",
+  "age": 30,
+  "pa": 272,
+  "target": -0.08017838387563497,
+  "marcel": 0.014283823517611094,
+  "last_obs": 6268,
+  "target_age_idx": 12
+ },
+ {
+  "player_id": 671056,
+  "player_name": "Iván Herrera",
+  "age": 26,
+  "pa": 717,
+  "target": 0.012979616124365045,
+  "marcel": 0.04139471669116107,
+  "last_obs": 6275,
+  "target_age_idx": 8
+ },
+ {
+  "player_id": 671218,
+  "player_name": "Heliot Ramos",
+  "age": 26,
+  "pa": 442,
+  "target": -0.00428838387563496,
+  "marcel": 0.015124803866446268,
+  "last_obs": 6288,
+  "target_age_idx": 8
+ },
+ {
+  "player_id": 671277,
+  "player_name": "Luis García Jr.",
+  "age": 26,
+  "pa": 543,
+  "target": 0.038481616124365015,
+  "marcel": 0.001803338695948009,
+  "last_obs": 6299,
+  "target_age_idx": 8
+ },
+ {
+  "player_id": 671289,
+  "player_name": "Tyler Freeman",
+  "age": 27,
+  "pa": 288,
+  "target": -0.027769383875634934,
+  "marcel": -0.0042640122623611165,
+  "last_obs": 6306,
+  "target_age_idx": 9
+ },
+ {
+  "player_id": 671732,
+  "player_name": "Lawrence Butler",
+  "age": 25,
+  "pa": 539,
+  "target": 0.003033616124365035,
+  "marcel": 0.011801659081479732,
+  "last_obs": 6310,
+  "target_age_idx": 7
+ },
+ {
+  "player_id": 671739,
+  "player_name": "Michael Harris II",
+  "age": 25,
+  "pa": 621,
+  "target": 0.032970616124365026,
+  "marcel": 0.0033434604213334884,
+  "last_obs": 6314,
+  "target_age_idx": 7
+ },
+ {
+  "player_id": 671976,
+  "player_name": "Tristan Peters",
+  "age": 26,
+  "pa": 491,
+  "target": 0.023129616124365038,
+  "marcel": -0.009527523080511469,
+  "last_obs": 6315,
+  "target_age_idx": 8
+ },
+ {
+  "player_id": 672275,
+  "player_name": "Patrick Bailey",
+  "age": 27,
+  "pa": 345,
+  "target": -0.045637383875634985,
+  "marcel": -0.028028082043163483,
+  "last_obs": 6321,
+  "target_age_idx": 9
+ },
+ {
+  "player_id": 672356,
+  "player_name": "Gabriel Arias",
+  "age": 26,
+  "pa": 149,
+  "target": -0.03215738387563494,
+  "marcel": -0.025072182602504545,
+  "last_obs": 6334,
+  "target_age_idx": 8
+ },
+ {
+  "player_id": 672386,
+  "player_name": "Alejandro Kirk",
+  "age": 27,
+  "pa": 313,
+  "target": 0.016881616124365062,
+  "marcel": 0.006951014304968639,
+  "last_obs": 6341,
+  "target_age_idx": 9
+ },
+ {
+  "player_id": 672515,
+  "player_name": "Gabriel Moreno",
+  "age": 26,
+  "pa": 549,
+  "target": 0.06354461612436502,
+  "marcel": 0.018868942147714673,
+  "last_obs": 6347,
+  "target_age_idx": 8
+ },
+ {
+  "player_id": 672580,
+  "player_name": "Maikel Garcia",
+  "age": 26,
+  "pa": 344,
+  "target": 0.0011636161243650522,
+  "marcel": 0.003483836485298708,
+  "last_obs": 6353,
+  "target_age_idx": 8
+ },
+ {
+  "player_id": 672640,
+  "player_name": "Otto Lopez",
+  "age": 27,
+  "pa": 687,
+  "target": 0.025853616124365042,
+  "marcel": -0.007852638703079173,
+  "last_obs": 6357,
+  "target_age_idx": 9
+ },
+ {
+  "player_id": 672695,
+  "player_name": "Geraldo Perdomo",
+  "age": 26,
+  "pa": 680,
+  "target": 0.02000661612436505,
+  "marcel": 0.033734893882547023,
+  "last_obs": 6364,
+  "target_age_idx": 8
+ },
+ {
+  "player_id": 672724,
+  "player_name": "Oswald Peraza",
+  "age": 26,
+  "pa": 370,
+  "target": -0.040842383875634936,
+  "marcel": -0.05009844283477877,
+  "last_obs": 6370,
+  "target_age_idx": 8
+ },
+ {
+  "player_id": 672761,
+  "player_name": "Wenceel Pérez",
+  "age": 26,
+  "pa": 175,
+  "target": -0.05414938387563495,
+  "marcel": 0.003555193870084683,
+  "last_obs": 6375,
+  "target_age_idx": 8
+ },
+ {
+  "player_id": 672820,
+  "player_name": "Lenyn Sosa",
+  "age": 26,
+  "pa": 117,
+  "target": -0.10291238387563495,
+  "marcel": -0.009198937505168814,
+  "last_obs": 6382,
+  "target_age_idx": 8
+ },
+ {
+  "player_id": 673237,
+  "player_name": "Yainer Diaz",
+  "age": 27,
+  "pa": 361,
+  "target": 0.017872616124365026,
+  "marcel": 0.01026767005311241,
+  "last_obs": 6387,
+  "target_age_idx": 9
+ },
+ {
+  "player_id": 673357,
+  "player_name": "Luis Robert Jr.",
+  "age": 28,
+  "pa": 230,
+  "target": -0.0058763838756349385,
+  "marcel": -0.0014856614944186997,
+  "last_obs": 6393,
+  "target_age_idx": 10
+ },
+ {
+  "player_id": 673490,
+  "player_name": "Ha-Seong Kim",
+  "age": 30,
+  "pa": 147,
+  "target": -0.13606438387563496,
+  "marcel": -0.0018474471625840594,
+  "last_obs": 6400,
+  "target_age_idx": 12
+ },
+ {
+  "player_id": 673548,
+  "player_name": "Seiya Suzuki",
+  "age": 31,
+  "pa": 634,
+  "target": 0.049649616124365026,
+  "marcel": 0.0326064267876488,
+  "last_obs": 6404,
+  "target_age_idx": 13
+ },
+ {
+  "player_id": 673962,
+  "player_name": "Josh Jung",
+  "age": 28,
+  "pa": 444,
+  "target": 0.04584161612436505,
+  "marcel": -0.00042547653739533065,
+  "last_obs": 6408,
+  "target_age_idx": 10
+ },
+ {
+  "player_id": 675961,
+  "player_name": "Alika Williams",
+  "age": 27,
+  "pa": 231,
+  "target": 0.003053616124365055,
+  "marcel": -0.025248385642292537,
+  "last_obs": 6421,
+  "target_age_idx": 9
+ },
+ {
+  "player_id": 676356,
+  "player_name": "Jonny DeLuca",
+  "age": 27,
+  "pa": 370,
+  "target": 0.0005286161243650556,
+  "marcel": -0.012307969454521672,
+  "last_obs": 6437,
+  "target_age_idx": 9
+ },
+ {
+  "player_id": 676369,
+  "player_name": "Nelson Velázquez",
+  "age": 27,
+  "pa": 113,
+  "target": -0.029974383875634947,
+  "marcel": 0.0034871666347520702,
+  "last_obs": 6440,
+  "target_age_idx": 9
+ },
+ {
+  "player_id": 676391,
+  "player_name": "Ernie Clement",
+  "age": 30,
+  "pa": 621,
+  "target": -0.03234738387563496,
+  "marcel": -0.00549917486617757,
+  "last_obs": 6445,
+  "target_age_idx": 12
+ },
+ {
+  "player_id": 676439,
+  "player_name": "Hunter Feduccia",
+  "age": 29,
+  "pa": 251,
+  "target": -0.030835383875634947,
+  "marcel": -0.02452098532172331,
+  "last_obs": 6447,
+  "target_age_idx": 11
+ },
+ {
+  "player_id": 676475,
+  "player_name": "Alec Burleson",
+  "age": 27,
+  "pa": 670,
+  "target": 0.036447616124365034,
+  "marcel": 0.01612984790476879,
+  "last_obs": 6452,
+  "target_age_idx": 9
+ },
+ {
+  "player_id": 676609,
+  "player_name": "José Caballero",
+  "age": 29,
+  "pa": 456,
+  "target": -0.02664638387563495,
+  "marcel": -0.014296284140563553,
+  "last_obs": 6465,
+  "target_age_idx": 11
+ },
+ {
+  "player_id": 676694,
+  "player_name": "Jake Meyers",
+  "age": 30,
+  "pa": 153,
+  "target": -0.051750383875634964,
+  "marcel": -0.010093194885189116,
+  "last_obs": 6480,
+  "target_age_idx": 12
+ },
+ {
+  "player_id": 676724,
+  "player_name": "Jared Young",
+  "age": 30,
+  "pa": 342,
+  "target": 0.016001616124365015,
+  "marcel": -0.004213939737320316,
+  "last_obs": 6488,
+  "target_age_idx": 12
+ },
+ {
+  "player_id": 676914,
+  "player_name": "Davis Schneider",
+  "age": 27,
+  "pa": 156,
+  "target": -0.025923383875634975,
+  "marcel": 0.010034403131011227,
+  "last_obs": 6502,
+  "target_age_idx": 9
+ },
+ {
+  "player_id": 677587,
+  "player_name": "Brayan Rocchio",
+  "age": 25,
+  "pa": 592,
+  "target": -0.004986383875634937,
+  "marcel": -0.020758975504445998,
+  "last_obs": 6520,
+  "target_age_idx": 7
+ },
+ {
+  "player_id": 677588,
+  "player_name": "José Tena",
+  "age": 25,
+  "pa": 288,
+  "target": -0.017343383875634943,
+  "marcel": -0.005678598878385233,
+  "last_obs": 6523,
+  "target_age_idx": 7
+ },
+ {
+  "player_id": 677592,
+  "player_name": "Everson Pereira",
+  "age": 25,
+  "pa": 111,
+  "target": 0.011047616124365056,
+  "marcel": -0.03229856260242714,
+  "last_obs": 6525,
+  "target_age_idx": 7
+ },
+ {
+  "player_id": 677594,
+  "player_name": "Julio Rodríguez",
+  "age": 25,
+  "pa": 654,
+  "target": -0.006371383875634962,
+  "marcel": 0.02798465002001077,
+  "last_obs": 6529,
+  "target_age_idx": 7
+ },
+ {
+  "player_id": 677649,
+  "player_name": "Ezequiel Duran",
+  "age": 27,
+  "pa": 597,
+  "target": 0.007313616124365041,
+  "marcel": -0.017817609329134232,
+  "last_obs": 6535,
+  "target_age_idx": 9
+ },
+ {
+  "player_id": 677800,
+  "player_name": "Wilyer Abreu",
+  "age": 27,
+  "pa": 681,
+  "target": 0.018646616124365023,
+  "marcel": 0.02320252194279515,
+  "last_obs": 6538,
+  "target_age_idx": 9
+ },
+ {
+  "player_id": 677870,
+  "player_name": "Leo Jiménez",
+  "age": 25,
+  "pa": 194,
+  "target": -0.04915538387563495,
+  "marcel": -0.006251157716074263,
+  "last_obs": 6540,
+  "target_age_idx": 7
+ },
+ {
+  "player_id": 677942,
+  "player_name": "Blaze Alexander",
+  "age": 27,
+  "pa": 289,
+  "target": 0.024013616124365034,
+  "marcel": 0.0010035927476441664,
+  "last_obs": 6545,
+  "target_age_idx": 9
+ },
+ {
+  "player_id": 677950,
+  "player_name": "Alek Thomas",
+  "age": 26,
+  "pa": 120,
+  "target": -0.07289138387563496,
+  "marcel": -0.019784464811200386,
+  "last_obs": 6550,
+  "target_age_idx": 8
+ },
+ {
+  "player_id": 677951,
+  "player_name": "Bobby Witt Jr.",
+  "age": 26,
+  "pa": 632,
+  "target": 0.029021616124365046,
+  "marcel": 0.0585264942906345,
+  "last_obs": 6554,
+  "target_age_idx": 8
+ },
+ {
+  "player_id": 678011,
+  "player_name": "Anthony Seigler",
+  "age": 27,
+  "pa": 173,
+  "target": 0.004477616124365036,
+  "marcel": -0.013706965262599291,
+  "last_obs": 6561,
+  "target_age_idx": 9
+ },
+ {
+  "player_id": 678246,
+  "player_name": "Miguel Vargas",
+  "age": 26,
+  "pa": 704,
+  "target": 0.046710616124365056,
+  "marcel": -0.010047656846072284,
+  "last_obs": 6569,
+  "target_age_idx": 8
+ },
+ {
+  "player_id": 678391,
+  "player_name": "Jorbit Vivas",
+  "age": 25,
+  "pa": 364,
+  "target": -0.018722383875634963,
+  "marcel": -0.008265859720896662,
+  "last_obs": 6570,
+  "target_age_idx": 7
+ },
+ {
+  "player_id": 678489,
+  "player_name": "Jorge Barrosa",
+  "age": 25,
+  "pa": 174,
+  "target": -0.03929738387563497,
+  "marcel": -0.031123683842014693,
+  "last_obs": 6572,
+  "target_age_idx": 7
+ },
+ {
+  "player_id": 678545,
+  "player_name": "Osleivis Basabe",
+  "age": 25,
+  "pa": 143,
+  "target": -0.04510138387563495,
+  "marcel": -0.0035175737807249807,
+  "last_obs": 6573,
+  "target_age_idx": 7
+ },
+ {
+  "player_id": 678554,
+  "player_name": "Curtis Mead",
+  "age": 25,
+  "pa": 329,
+  "target": 0.053477616124365024,
+  "marcel": -0.017060213406234204,
+  "last_obs": 6576,
+  "target_age_idx": 7
+ },
+ {
+  "player_id": 678662,
+  "player_name": "Ezequiel Tovar",
+  "age": 24,
+  "pa": 506,
+  "target": -0.04634438387563494,
+  "marcel": 0.006525041945972532,
+  "last_obs": 6580,
+  "target_age_idx": 6
+ },
+ {
+  "player_id": 678882,
+  "player_name": "Ceddanne Rafaela",
+  "age": 25,
+  "pa": 576,
+  "target": 0.015394616124365046,
+  "marcel": -0.005159852190499026,
+  "last_obs": 6585,
+  "target_age_idx": 7
+ },
+ {
+  "player_id": 679529,
+  "player_name": "Spencer Torkelson",
+  "age": 26,
+  "pa": 612,
+  "target": 0.020443616124365016,
+  "marcel": 0.015064702838222144,
+  "last_obs": 6596,
+  "target_age_idx": 8
+ },
+ {
+  "player_id": 679822,
+  "player_name": "Justin Foscue",
+  "age": 27,
+  "pa": 247,
+  "target": 0.03731361612436501,
+  "marcel": -0.030681877586555495,
+  "last_obs": 6601,
+  "target_age_idx": 9
+ },
+ {
+  "player_id": 679845,
+  "player_name": "Nick Loftin",
+  "age": 27,
+  "pa": 426,
+  "target": -0.0013953838756349812,
+  "marcel": -0.0206594730775867,
+  "last_obs": 6604,
+  "target_age_idx": 9
+ },
+ {
+  "player_id": 680574,
+  "player_name": "Matt McLain",
+  "age": 26,
+  "pa": 496,
+  "target": -0.043904383875634945,
+  "marcel": 0.002944950083870579,
+  "last_obs": 6616,
+  "target_age_idx": 8
+ },
+ {
+  "player_id": 680700,
+  "player_name": "Richie Palacios",
+  "age": 29,
+  "pa": 399,
+  "target": -0.0006943838756349741,
+  "marcel": 0.004180080195154923,
+  "last_obs": 6622,
+  "target_age_idx": 11
+ },
+ {
+  "player_id": 680728,
+  "player_name": "Adrian Del Castillo",
+  "age": 26,
+  "pa": 197,
+  "target": -0.06894038387563495,
+  "marcel": 0.012109071493495216,
+  "last_obs": 6629,
+  "target_age_idx": 8
+ },
+ {
+  "player_id": 680757,
+  "player_name": "Steven Kwan",
+  "age": 28,
+  "pa": 637,
+  "target": 0.017335616124365016,
+  "marcel": 0.00869756248573128,
+  "last_obs": 6635,
+  "target_age_idx": 10
+ },
+ {
+  "player_id": 680776,
+  "player_name": "Jarren Duran",
+  "age": 29,
+  "pa": 608,
+  "target": -0.04287538387563494,
+  "marcel": 0.028920392618896895,
+  "last_obs": 6642,
+  "target_age_idx": 11
+ },
+ {
+  "player_id": 680777,
+  "player_name": "Ryan Jeffers",
+  "age": 29,
+  "pa": 369,
+  "target": 0.037981616124365014,
+  "marcel": 0.01706477463411532,
+  "last_obs": 6648,
+  "target_age_idx": 11
+ },
+ {
+  "player_id": 680779,
+  "player_name": "Henry Davis",
+  "age": 26,
+  "pa": 298,
+  "target": -0.04984038387563494,
+  "marcel": -0.04419984120376297,
+  "last_obs": 6651,
+  "target_age_idx": 8
+ },
+ {
+  "player_id": 680869,
+  "player_name": "Zack Gelof",
+  "age": 26,
+  "pa": 435,
+  "target": 0.029677616124365036,
+  "marcel": -0.01226526126742461,
+  "last_obs": 6658,
+  "target_age_idx": 8
+ },
+ {
+  "player_id": 680977,
+  "player_name": "Brendan Donovan",
+  "age": 29,
+  "pa": 159,
+  "target": 0.032371616124365066,
+  "marcel": 0.01976873313843225,
+  "last_obs": 6668,
+  "target_age_idx": 11
+ },
+ {
+  "player_id": 681082,
+  "player_name": "Bryson Stott",
+  "age": 28,
+  "pa": 608,
+  "target": 0.009120616124365044,
+  "marcel": -0.0003341631751268559,
+  "last_obs": 6672,
+  "target_age_idx": 10
+ },
+ {
+  "player_id": 681297,
+  "player_name": "Colton Cowser",
+  "age": 26,
+  "pa": 392,
+  "target": -0.009063383875634934,
+  "marcel": 0.0012529531424901874,
+  "last_obs": 6679,
+  "target_age_idx": 8
+ },
+ {
+  "player_id": 681351,
+  "player_name": "Logan O'Hoppe",
+  "age": 26,
+  "pa": 274,
+  "target": -0.05637238387563498,
+  "marcel": -0.007057094585944945,
+  "last_obs": 6683,
+  "target_age_idx": 8
+ },
+ {
+  "player_id": 681393,
+  "player_name": "Connor Norby",
+  "age": 26,
+  "pa": 383,
+  "target": 0.006871616124365043,
+  "marcel": 0.0006962953224712298,
+  "last_obs": 6685,
+  "target_age_idx": 8
+ },
+ {
+  "player_id": 681481,
+  "player_name": "Kerry Carpenter",
+  "age": 28,
+  "pa": 259,
+  "target": -0.015711383875634977,
+  "marcel": 0.03237060135122222,
+  "last_obs": 6691,
+  "target_age_idx": 10
+ },
+ {
+  "player_id": 681508,
+  "player_name": "Mickey Gasper",
+  "age": 30,
+  "pa": 225,
+  "target": 0.04459461612436505,
+  "marcel": -0.0337979976593441,
+  "last_obs": 6693,
+  "target_age_idx": 12
+ },
+ {
+  "player_id": 681546,
+  "player_name": "James Outman",
+  "age": 29,
+  "pa": 170,
+  "target": -0.06995738387563497,
+  "marcel": -0.012859825618131537,
+  "last_obs": 6698,
+  "target_age_idx": 11
+ },
+ {
+  "player_id": 681624,
+  "player_name": "Andy Pages",
+  "age": 25,
+  "pa": 574,
+  "target": 0.03559061612436504,
+  "marcel": 0.01728302114722985,
+  "last_obs": 6704,
+  "target_age_idx": 7
+ },
+ {
+  "player_id": 681715,
+  "player_name": "Heriberto Hernández",
+  "age": 26,
+  "pa": 505,
+  "target": 0.013008616124365047,
+  "marcel": 0.021362798191033316,
+  "last_obs": 6705,
+  "target_age_idx": 8
+ },
+ {
+  "player_id": 681807,
+  "player_name": "David Fry",
+  "age": 30,
+  "pa": 214,
+  "target": -0.012427383875634967,
+  "marcel": 0.003015449853476737,
+  "last_obs": 6708,
+  "target_age_idx": 12
+ },
+ {
+  "player_id": 682177,
+  "player_name": "Daniel Schneemann",
+  "age": 29,
+  "pa": 286,
+  "target": -0.043979383875634936,
+  "marcel": -0.01958259142389157,
+  "last_obs": 6722,
+  "target_age_idx": 11
+ },
+ {
+  "player_id": 682622,
+  "player_name": "Noelvi Marte",
+  "age": 24,
+  "pa": 201,
+  "target": -0.07470538387563497,
+  "marcel": 0.0007402323642872188,
+  "last_obs": 6731,
+  "target_age_idx": 6
+ },
+ {
+  "player_id": 682626,
+  "player_name": "Francisco Alvarez",
+  "age": 24,
+  "pa": 420,
+  "target": -0.003127383875634937,
+  "marcel": 0.015280098412560561,
+  "last_obs": 6735,
+  "target_age_idx": 6
+ },
+ {
+  "player_id": 682657,
+  "player_name": "Angel Martínez",
+  "age": 24,
+  "pa": 416,
+  "target": 0.009187616124365028,
+  "marcel": -0.01809909726230291,
+  "last_obs": 6743,
+  "target_age_idx": 6
+ },
+ {
+  "player_id": 682663,
+  "player_name": "Agustín Ramírez",
+  "age": 24,
+  "pa": 255,
+  "target": -0.01599038387563495,
+  "marcel": 0.0010511314497977375,
+  "last_obs": 6744,
+  "target_age_idx": 6
+ },
+ {
+  "player_id": 682668,
+  "player_name": "Luisangel Acuña",
+  "age": 24,
+  "pa": 224,
+  "target": -0.07522238387563496,
+  "marcel": -0.007547969410511446,
+  "last_obs": 6746,
+  "target_age_idx": 6
+ },
+ {
+  "player_id": 682829,
+  "player_name": "Elly De La Cruz",
+  "age": 24,
+  "pa": 636,
+  "target": 0.06330661612436506,
+  "marcel": 0.027903331535345355,
+  "last_obs": 6751,
+  "target_age_idx": 6
+ },
+ {
+  "player_id": 682848,
+  "player_name": "Endy Rodríguez",
+  "age": 26,
+  "pa": 159,
+  "target": 0.05350861612436503,
+  "marcel": -0.020496604727466394,
+  "last_obs": 6753,
+  "target_age_idx": 8
+ },
+ {
+  "player_id": 682928,
+  "player_name": "CJ Abrams",
+  "age": 25,
+  "pa": 654,
+  "target": 0.04110661612436506,
+  "marcel": 0.012302921869179972,
+  "last_obs": 6760,
+  "target_age_idx": 7
+ },
+ {
+  "player_id": 682985,
+  "player_name": "Riley Greene",
+  "age": 25,
+  "pa": 592,
+  "target": 0.04984061612436502,
+  "marcel": 0.03761601230383821,
+  "last_obs": 6764,
+  "target_age_idx": 7
+ },
+ {
+  "player_id": 682997,
+  "player_name": "Tyler Callihan",
+  "age": 26,
+  "pa": 107,
+  "target": -0.02216038387563496,
+  "marcel": 0.001527860084424959,
+  "last_obs": 6767,
+  "target_age_idx": 8
+ },
+ {
+  "player_id": 682998,
+  "player_name": "Corbin Carroll",
+  "age": 25,
+  "pa": 671,
+  "target": 0.024659616124365014,
+  "marcel": 0.04451017137846608,
+  "last_obs": 6771,
+  "target_age_idx": 7
+ },
+ {
+  "player_id": 683002,
+  "player_name": "Gunnar Henderson",
+  "age": 25,
+  "pa": 702,
+  "target": -0.0035623838756349557,
+  "marcel": 0.04556111884300035,
+  "last_obs": 6775,
+  "target_age_idx": 7
+ },
+ {
+  "player_id": 683011,
+  "player_name": "Anthony Volpe",
+  "age": 25,
+  "pa": 246,
+  "target": -0.019649383875634974,
+  "marcel": -0.015142799004543017,
+  "last_obs": 6778,
+  "target_age_idx": 7
+ },
+ {
+  "player_id": 683083,
+  "player_name": "Nasim Nuñez",
+  "age": 25,
+  "pa": 493,
+  "target": -0.06581538387563496,
+  "marcel": 0.003614134517580969,
+  "last_obs": 6784,
+  "target_age_idx": 7
+ },
+ {
+  "player_id": 683146,
+  "player_name": "Brett Baty",
+  "age": 26,
+  "pa": 473,
+  "target": -0.012277383875634984,
+  "marcel": -0.005658189081284459,
+  "last_obs": 6789,
+  "target_age_idx": 8
+ },
+ {
+  "player_id": 683357,
+  "player_name": "Owen Caissie",
+  "age": 23,
+  "pa": 330,
+  "target": -0.012874383875634943,
+  "marcel": 0.004216828614561019,
+  "last_obs": 6791,
+  "target_age_idx": 5
+ },
+ {
+  "player_id": 683734,
+  "player_name": "Andrew Vaughn",
+  "age": 28,
+  "pa": 331,
+  "target": 0.05176261612436506,
+  "marcel": 1.1672623697833728e-05,
+  "last_obs": 6796,
+  "target_age_idx": 10
+ },
+ {
+  "player_id": 683737,
+  "player_name": "Michael Busch",
+  "age": 28,
+  "pa": 710,
+  "target": 0.01642561612436505,
+  "marcel": 0.03277723041998759,
+  "last_obs": 6799,
+  "target_age_idx": 10
+ },
+ {
+  "player_id": 683748,
+  "player_name": "Victor Mesa Jr.",
+  "age": 24,
+  "pa": 262,
+  "target": 0.03899061612436505,
+  "marcel": 0.0058451372734172335,
+  "last_obs": 6800,
+  "target_age_idx": 6
+ },
+ {
+  "player_id": 683766,
+  "player_name": "Christian Koss",
+  "age": 28,
+  "pa": 221,
+  "target": -0.06513138387563494,
+  "marcel": -0.005445996541648734,
+  "last_obs": 6801,
+  "target_age_idx": 10
+ },
+ {
+  "player_id": 685133,
+  "player_name": "Wade Meckler",
+  "age": 26,
+  "pa": 337,
+  "target": 0.025069616124365035,
+  "marcel": -0.0007458224988274309,
+  "last_obs": 6803,
+  "target_age_idx": 8
+ },
+ {
+  "player_id": 686217,
+  "player_name": "Sal Frelick",
+  "age": 26,
+  "pa": 384,
+  "target": -0.041324383875634974,
+  "marcel": 0.00753180426230049,
+  "last_obs": 6808,
+  "target_age_idx": 8
+ },
+ {
+  "player_id": 686452,
+  "player_name": "Drew Millas",
+  "age": 28,
+  "pa": 152,
+  "target": -0.06553038387563498,
+  "marcel": 0.005848691405321016,
+  "last_obs": 6811,
+  "target_age_idx": 10
+ },
+ {
+  "player_id": 686469,
+  "player_name": "Vinnie Pasquantino",
+  "age": 28,
+  "pa": 481,
+  "target": 0.015058616124365043,
+  "marcel": 0.019010939241469182,
+  "last_obs": 6815,
+  "target_age_idx": 10
+ },
+ {
+  "player_id": 686475,
+  "player_name": "Tyler Tolbert",
+  "age": 28,
+  "pa": 148,
+  "target": 0.012598616124365025,
+  "marcel": 0.0004098039396208675,
+  "last_obs": 6816,
+  "target_age_idx": 10
+ },
+ {
+  "player_id": 686527,
+  "player_name": "Dominic Canzone",
+  "age": 28,
+  "pa": 533,
+  "target": 0.037271616124365026,
+  "marcel": 0.008109306117557724,
+  "last_obs": 6821,
+  "target_age_idx": 10
+ },
+ {
+  "player_id": 686555,
+  "player_name": "Isaac Collins",
+  "age": 28,
+  "pa": 519,
+  "target": -0.02290438387563498,
+  "marcel": 0.01866018380743245,
+  "last_obs": 6826,
+  "target_age_idx": 10
+ },
+ {
+  "player_id": 686611,
+  "player_name": "Dylan Crews",
+  "age": 24,
+  "pa": 443,
+  "target": -0.022739383875634955,
+  "marcel": -0.011861710866139907,
+  "last_obs": 6828,
+  "target_age_idx": 6
+ },
+ {
+  "player_id": 686668,
+  "player_name": "Brenton Doyle",
+  "age": 28,
+  "pa": 223,
+  "target": -0.03585538387563497,
+  "marcel": -0.013943768248659116,
+  "last_obs": 6831,
+  "target_age_idx": 10
+ },
+ {
+  "player_id": 686681,
+  "player_name": "Michael Massey",
+  "age": 28,
+  "pa": 452,
+  "target": 0.002025616124365026,
+  "marcel": -0.02078222390613016,
+  "last_obs": 6839,
+  "target_age_idx": 10
+ },
+ {
+  "player_id": 686765,
+  "player_name": "Nick Sogard",
+  "age": 28,
+  "pa": 277,
+  "target": 0.008491616124365053,
+  "marcel": -0.006403094853396185,
+  "last_obs": 6842,
+  "target_age_idx": 10
+ },
+ {
+  "player_id": 686780,
+  "player_name": "Pedro Pagés",
+  "age": 27,
+  "pa": 211,
+  "target": -0.05266838387563494,
+  "marcel": -0.020006481864451253,
+  "last_obs": 6844,
+  "target_age_idx": 9
+ },
+ {
+  "player_id": 686797,
+  "player_name": "Brooks Lee",
+  "age": 25,
+  "pa": 631,
+  "target": -9.383875634982886e-06,
+  "marcel": -0.018274158836487364,
+  "last_obs": 6846,
+  "target_age_idx": 7
+ },
+ {
+  "player_id": 686948,
+  "player_name": "Drake Baldwin",
+  "age": 25,
+  "pa": 615,
+  "target": 0.04119061612436503,
+  "marcel": 0.03253554597680336,
+  "last_obs": 6854,
+  "target_age_idx": 7
+ },
+ {
+  "player_id": 687093,
+  "player_name": "Vaughn Grissom",
+  "age": 25,
+  "pa": 474,
+  "target": -0.010415383875634954,
+  "marcel": -0.0201441458578534,
+  "last_obs": 6858,
+  "target_age_idx": 7
+ },
+ {
+  "player_id": 687221,
+  "player_name": "Dalton Rushing",
+  "age": 25,
+  "pa": 253,
+  "target": 0.027582616124365023,
+  "marcel": -0.015372040653425845,
+  "last_obs": 6859,
+  "target_age_idx": 7
+ },
+ {
+  "player_id": 687231,
+  "player_name": "Darell Hernaiz",
+  "age": 24,
+  "pa": 157,
+  "target": -0.041194383875634955,
+  "marcel": -0.024343108022827797,
+  "last_obs": 6861,
+  "target_age_idx": 6
+ },
+ {
+  "player_id": 687263,
+  "player_name": "Zach Neto",
+  "age": 25,
+  "pa": 704,
+  "target": 0.01995861612436506,
+  "marcel": 0.02117056314436594,
+  "last_obs": 6864,
+  "target_age_idx": 7
+ },
+ {
+  "player_id": 687363,
+  "player_name": "Victor Scott II",
+  "age": 25,
+  "pa": 195,
+  "target": -0.07360738387563495,
+  "marcel": -0.02858017977542776,
+  "last_obs": 6866,
+  "target_age_idx": 7
+ },
+ {
+  "player_id": 687401,
+  "player_name": "Joey Ortiz",
+  "age": 27,
+  "pa": 415,
+  "target": 0.004528616124365059,
+  "marcel": -0.01722185922156766,
+  "last_obs": 6869,
+  "target_age_idx": 9
+ },
+ {
+  "player_id": 687462,
+  "player_name": "Spencer Horwitz",
+  "age": 28,
+  "pa": 451,
+  "target": 0.0028326161243650283,
+  "marcel": 0.025375165866887317,
+  "last_obs": 6872,
+  "target_age_idx": 10
+ },
+ {
+  "player_id": 687515,
+  "player_name": "Colby Thomas",
+  "age": 25,
+  "pa": 121,
+  "target": -0.06643938387563497,
+  "marcel": -0.00037311649361126964,
+  "last_obs": 6874,
+  "target_age_idx": 7
+ },
+ {
+  "player_id": 687551,
+  "player_name": "Drew Gilbert",
+  "age": 25,
+  "pa": 393,
+  "target": 0.0038106161243650627,
+  "marcel": -0.0094388413671736,
+  "last_obs": 6877,
+  "target_age_idx": 7
+ },
+ {
+  "player_id": 687597,
+  "player_name": "Jordan Beck",
+  "age": 25,
+  "pa": 180,
+  "target": -0.06812638387563497,
+  "marcel": -0.0010904128436643457,
+  "last_obs": 6879,
+  "target_age_idx": 7
+ },
+ {
+  "player_id": 687637,
+  "player_name": "Dylan Beavers",
+  "age": 24,
+  "pa": 363,
+  "target": -0.01466838387563496,
+  "marcel": 0.022152354563317156,
+  "last_obs": 6880,
+  "target_age_idx": 6
+ },
+ {
+  "player_id": 687859,
+  "player_name": "Troy Johnston",
+  "age": 29,
+  "pa": 449,
+  "target": 0.012913616124365035,
+  "marcel": 0.004944742104413757,
+  "last_obs": 6883,
+  "target_age_idx": 11
+ },
+ {
+  "player_id": 687952,
+  "player_name": "Christian Encarnacion-Strand",
+  "age": 26,
+  "pa": 213,
+  "target": 0.04162661612436502,
+  "marcel": -0.013543728750426365,
+  "last_obs": 6886,
+  "target_age_idx": 8
+ },
+ {
+  "player_id": 687957,
+  "player_name": "Dustin Harris",
+  "age": 26,
+  "pa": 152,
+  "target": 0.009200616124365013,
+  "marcel": 0.0035033199357322187,
+  "last_obs": 6888,
+  "target_age_idx": 8
+ },
+ {
+  "player_id": 688363,
+  "player_name": "Graham Pauley",
+  "age": 25,
+  "pa": 154,
+  "target": -0.04204138387563494,
+  "marcel": -0.005279515658365985,
+  "last_obs": 6890,
+  "target_age_idx": 7
+ },
+ {
+  "player_id": 689414,
+  "player_name": "Liam Hicks",
+  "age": 27,
+  "pa": 554,
+  "target": 0.03560261612436505,
+  "marcel": 0.0035384804588958763,
+  "last_obs": 6897,
+  "target_age_idx": 9
+ },
+ {
+  "player_id": 690976,
+  "player_name": "Alex Freeland",
+  "age": 24,
+  "pa": 269,
+  "target": -0.018970383875634933,
+  "marcel": -0.002500518899311688,
+  "last_obs": 6902,
+  "target_age_idx": 6
+ },
+ {
+  "player_id": 690984,
+  "player_name": "Petey Halpin",
+  "age": 24,
+  "pa": 195,
+  "target": -0.052326383875634985,
+  "marcel": 0.012087725665044458,
+  "last_obs": 6903,
+  "target_age_idx": 6
+ },
+ {
+  "player_id": 690993,
+  "player_name": "Colt Keith",
+  "age": 24,
+  "pa": 423,
+  "target": 0.004116616124365036,
+  "marcel": 0.010864544675405596,
+  "last_obs": 6906,
+  "target_age_idx": 6
+ },
+ {
+  "player_id": 691011,
+  "player_name": "Drew Romo",
+  "age": 24,
+  "pa": 206,
+  "target": -0.07307938387563495,
+  "marcel": -0.011324291355290339,
+  "last_obs": 6908,
+  "target_age_idx": 6
+ },
+ {
+  "player_id": 691016,
+  "player_name": "Tyler Soderstrom",
+  "age": 24,
+  "pa": 453,
+  "target": 0.033063616124365036,
+  "marcel": 0.026701714941213095,
+  "last_obs": 6911,
+  "target_age_idx": 6
+ },
+ {
+  "player_id": 691019,
+  "player_name": "Kyle Teel",
+  "age": 24,
+  "pa": 144,
+  "target": 0.000702616124365063,
+  "marcel": 0.030029548972299924,
+  "last_obs": 6912,
+  "target_age_idx": 6
+ },
+ {
+  "player_id": 691023,
+  "player_name": "Jordan Walker",
+  "age": 24,
+  "pa": 667,
+  "target": 0.027411616124365046,
+  "marcel": -0.010631880524821169,
+  "last_obs": 6915,
+  "target_age_idx": 6
+ },
+ {
+  "player_id": 691026,
+  "player_name": "Masyn Winn",
+  "age": 24,
+  "pa": 532,
+  "target": -0.03323338387563496,
+  "marcel": -0.0015859460071883102,
+  "last_obs": 6918,
+  "target_age_idx": 6
+ },
+ {
+  "player_id": 691176,
+  "player_name": "Jasson Domínguez",
+  "age": 23,
+  "pa": 222,
+  "target": -0.037274383875634975,
+  "marcel": 0.01344297029781999,
+  "last_obs": 6921,
+  "target_age_idx": 5
+ },
+ {
+  "player_id": 691406,
+  "player_name": "Junior Caminero",
+  "age": 22,
+  "pa": 702,
+  "target": 0.059030616124365054,
+  "marcel": 0.04013577306925309,
+  "last_obs": 6928,
+  "target_age_idx": 4
+ },
+ {
+  "player_id": 691594,
+  "player_name": "Javier Sanoja",
+  "age": 23,
+  "pa": 490,
+  "target": 0.025840616124365057,
+  "marcel": -0.0031717338938918593,
+  "last_obs": 6930,
+  "target_age_idx": 5
+ },
+ {
+  "player_id": 691718,
+  "player_name": "Pete Crow-Armstrong",
+  "age": 24,
+  "pa": 726,
+  "target": 0.08319061612436501,
+  "marcel": 0.0074215788169429975,
+  "last_obs": 6933,
+  "target_age_idx": 6
+ },
+ {
+  "player_id": 691720,
+  "player_name": "Kyle Karros",
+  "age": 23,
+  "pa": 475,
+  "target": 0.01968261612436506,
+  "marcel": -0.007113724639862373,
+  "last_obs": 6934,
+  "target_age_idx": 5
+ },
+ {
+  "player_id": 691723,
+  "player_name": "Coby Mayo",
+  "age": 24,
+  "pa": 454,
+  "target": 0.011957616124365023,
+  "marcel": -0.006585834222978648,
+  "last_obs": 6936,
+  "target_age_idx": 6
+ },
+ {
+  "player_id": 691777,
+  "player_name": "Max Muncy",
+  "age": 23,
+  "pa": 284,
+  "target": -0.01611238387563496,
+  "marcel": -0.0066994820429561175,
+  "last_obs": 6938,
+  "target_age_idx": 5
+ },
+ {
+  "player_id": 691781,
+  "player_name": "Brady House",
+  "age": 23,
+  "pa": 355,
+  "target": -0.0036383838756349762,
+  "marcel": -0.024466640456980826,
+  "last_obs": 6939,
+  "target_age_idx": 5
+ },
+ {
+  "player_id": 691783,
+  "player_name": "Jordan Lawlar",
+  "age": 23,
+  "pa": 136,
+  "target": 0.023356616124365015,
+  "marcel": -0.01419340330206198,
+  "last_obs": 6941,
+  "target_age_idx": 5
+ },
+ {
+  "player_id": 691785,
+  "player_name": "Marcelo Mayer",
+  "age": 23,
+  "pa": 245,
+  "target": -0.058612383875634944,
+  "marcel": 0.002534408598687532,
+  "last_obs": 6942,
+  "target_age_idx": 5
+ },
+ {
+  "player_id": 693304,
+  "player_name": "Nick Gonzales",
+  "age": 27,
+  "pa": 608,
+  "target": 0.022144616124365024,
+  "marcel": -0.010619710750979727,
+  "last_obs": 6951,
+  "target_age_idx": 9
+ },
+ {
+  "player_id": 693307,
+  "player_name": "Dillon Dingler",
+  "age": 27,
+  "pa": 607,
+  "target": 0.008703616124365043,
+  "marcel": 0.003251008472570871,
+  "last_obs": 6953,
+  "target_age_idx": 9
+ },
+ {
+  "player_id": 694192,
+  "player_name": "Jackson Chourio",
+  "age": 22,
+  "pa": 573,
+  "target": 0.04466761612436504,
+  "marcel": 0.031022903426280113,
+  "last_obs": 6957,
+  "target_age_idx": 4
+ },
+ {
+  "player_id": 694203,
+  "player_name": "Denzer Guzman",
+  "age": 22,
+  "pa": 304,
+  "target": -0.04928738387563497,
+  "marcel": 0.002016537755472003,
+  "last_obs": 6958,
+  "target_age_idx": 4
+ },
+ {
+  "player_id": 694208,
+  "player_name": "Moisés Ballesteros",
+  "age": 22,
+  "pa": 352,
+  "target": -0.04268138387563497,
+  "marcel": 0.026781333918430794,
+  "last_obs": 6959,
+  "target_age_idx": 4
+ },
+ {
+  "player_id": 694212,
+  "player_name": "Samuel Basallo",
+  "age": 21,
+  "pa": 399,
+  "target": -0.013233383875634941,
+  "marcel": -0.008086331148957071,
+  "last_obs": 6960,
+  "target_age_idx": 3
+ },
+ {
+  "player_id": 694362,
+  "player_name": "Blake Dunn",
+  "age": 27,
+  "pa": 155,
+  "target": 0.004036616124365067,
+  "marcel": -0.009767638639001097,
+  "last_obs": 6965,
+  "target_age_idx": 9
+ },
+ {
+  "player_id": 694374,
+  "player_name": "Tim Tawa",
+  "age": 27,
+  "pa": 351,
+  "target": -0.014382383875634952,
+  "marcel": -0.015844993774858873,
+  "last_obs": 6966,
+  "target_age_idx": 9
+ },
+ {
+  "player_id": 694376,
+  "player_name": "Shay Whitcomb",
+  "age": 27,
+  "pa": 122,
+  "target": -0.06713138387563497,
+  "marcel": -0.018358390013545,
+  "last_obs": 6968,
+  "target_age_idx": 9
+ },
+ {
+  "player_id": 694377,
+  "player_name": "Nick Yorke",
+  "age": 24,
+  "pa": 117,
+  "target": -0.05804638387563499,
+  "marcel": -0.004868092569193572,
+  "last_obs": 6970,
+  "target_age_idx": 6
+ },
+ {
+  "player_id": 694384,
+  "player_name": "Nolan Schanuel",
+  "age": 24,
+  "pa": 446,
+  "target": 0.011947616124365013,
+  "marcel": 0.018320747630559686,
+  "last_obs": 6973,
+  "target_age_idx": 6
+ },
+ {
+  "player_id": 694388,
+  "player_name": "Joey Loperfido",
+  "age": 27,
+  "pa": 121,
+  "target": -0.02951638387563499,
+  "marcel": 0.000708955083438767,
+  "last_obs": 6975,
+  "target_age_idx": 9
+ },
+ {
+  "player_id": 694497,
+  "player_name": "Evan Carter",
+  "age": 23,
+  "pa": 455,
+  "target": -0.04256138387563496,
+  "marcel": 0.01601739064566632,
+  "last_obs": 6978,
+  "target_age_idx": 5
+ },
+ {
+  "player_id": 694671,
+  "player_name": "Wyatt Langford",
+  "age": 24,
+  "pa": 471,
+  "target": 0.016356616124365064,
+  "marcel": 0.024669474492568788,
+  "last_obs": 6980,
+  "target_age_idx": 6
+ },
+ {
+  "player_id": 694728,
+  "player_name": "Brice Matthews",
+  "age": 24,
+  "pa": 233,
+  "target": -0.05612838387563496,
+  "marcel": 0.004966653690361256,
+  "last_obs": 6981,
+  "target_age_idx": 6
+ },
+ {
+  "player_id": 695336,
+  "player_name": "Thomas Saggese",
+  "age": 24,
+  "pa": 180,
+  "target": -0.02996638387563494,
+  "marcel": -0.011473889133994275,
+  "last_obs": 6987,
+  "target_age_idx": 6
+ },
+ {
+  "player_id": 695506,
+  "player_name": "Jac Caglianone",
+  "age": 23,
+  "pa": 553,
+  "target": 0.043746616124365034,
+  "marcel": -0.026406502382319952,
+  "last_obs": 6990,
+  "target_age_idx": 5
+ },
+ {
+  "player_id": 695578,
+  "player_name": "James Wood",
+  "age": 23,
+  "pa": 623,
+  "target": 0.06668361612436502,
+  "marcel": 0.042370283626765315,
+  "last_obs": 6992,
+  "target_age_idx": 5
+ },
+ {
+  "player_id": 695600,
+  "player_name": "Carter Jensen",
+  "age": 22,
+  "pa": 603,
+  "target": 0.024901616124365034,
+  "marcel": 0.03404096969897846,
+  "last_obs": 6993,
+  "target_age_idx": 4
+ },
+ {
+  "player_id": 695657,
+  "player_name": "Colson Montgomery",
+  "age": 24,
+  "pa": 638,
+  "target": -0.016622383875634972,
+  "marcel": 0.03288706750010978,
+  "last_obs": 6994,
+  "target_age_idx": 6
+ },
+ {
+  "player_id": 695670,
+  "player_name": "Harry Ford",
+  "age": 23,
+  "pa": 118,
+  "target": -0.014806383875634987,
+  "marcel": 0.007540473926835378,
+  "last_obs": 6995,
+  "target_age_idx": 5
+ },
+ {
+  "player_id": 695681,
+  "player_name": "Christian Moore",
+  "age": 23,
+  "pa": 147,
+  "target": -0.07713938387563496,
+  "marcel": 8.62790903909394e-05,
+  "last_obs": 6996,
+  "target_age_idx": 5
+ },
+ {
+  "player_id": 695734,
+  "player_name": "Daylen Lile",
+  "age": 23,
+  "pa": 655,
+  "target": -0.004299383875634943,
+  "marcel": 0.04040891510882866,
+  "last_obs": 6997,
+  "target_age_idx": 5
+ },
+ {
+  "player_id": 696030,
+  "player_name": "Alejandro Osuna",
+  "age": 23,
+  "pa": 233,
+  "target": -0.012991383875634976,
+  "marcel": -0.007465424451628511,
+  "last_obs": 6998,
+  "target_age_idx": 5
+ },
+ {
+  "player_id": 696100,
+  "player_name": "Hunter Goodman",
+  "age": 26,
+  "pa": 574,
+  "target": 0.03865661612436505,
+  "marcel": 0.02281032245144121,
+  "last_obs": 7001,
+  "target_age_idx": 8
+ },
+ {
+  "player_id": 696285,
+  "player_name": "Jacob Young",
+  "age": 26,
+  "pa": 471,
+  "target": -0.0034543838756349587,
+  "marcel": -0.02061132490475076,
+  "last_obs": 7004,
+  "target_age_idx": 8
+ },
+ {
+  "player_id": 699625,
+  "player_name": "Jimmy Crooks",
+  "age": 24,
+  "pa": 149,
+  "target": -0.05253038387563497,
+  "marcel": -0.014095406140217759,
+  "last_obs": 7005,
+  "target_age_idx": 6
+ },
+ {
+  "player_id": 700250,
+  "player_name": "Ben Rice",
+  "age": 27,
+  "pa": 667,
+  "target": 0.06761361612436506,
+  "marcel": 0.02388335191394736,
+  "last_obs": 7010,
+  "target_age_idx": 9
+ },
+ {
+  "player_id": 700337,
+  "player_name": "Edgar Quero",
+  "age": 23,
+  "pa": 217,
+  "target": -0.06576538387563496,
+  "marcel": 0.00706470846600088,
+  "last_obs": 7011,
+  "target_age_idx": 5
+ },
+ {
+  "player_id": 700932,
+  "player_name": "Kyle Manzardo",
+  "age": 25,
+  "pa": 356,
+  "target": -0.011240383875634974,
+  "marcel": 0.016358304038210758,
+  "last_obs": 7013,
+  "target_age_idx": 7
+ },
+ {
+  "player_id": 701350,
+  "player_name": "Roman Anthony",
+  "age": 22,
+  "pa": 242,
+  "target": 0.009583616124365035,
+  "marcel": 0.04998227613012168,
+  "last_obs": 7016,
+  "target_age_idx": 4
+ },
+ {
+  "player_id": 701358,
+  "player_name": "Cam Smith",
+  "age": 23,
+  "pa": 568,
+  "target": -0.02370638387563495,
+  "marcel": 0.0006496960196790136,
+  "last_obs": 7017,
+  "target_age_idx": 5
+ },
+ {
+  "player_id": 701398,
+  "player_name": "Sal Stewart",
+  "age": 22,
+  "pa": 700,
+  "target": 0.02283661612436505,
+  "marcel": 0.021621128847386317,
+  "last_obs": 7018,
+  "target_age_idx": 4
+ },
+ {
+  "player_id": 701538,
+  "player_name": "Jackson Merrill",
+  "age": 23,
+  "pa": 664,
+  "target": 0.00402761612436503,
+  "marcel": 0.035810465965693816,
+  "last_obs": 7020,
+  "target_age_idx": 5
+ },
+ {
+  "player_id": 701675,
+  "player_name": "Nathan Church",
+  "age": 25,
+  "pa": 470,
+  "target": -0.028705383875634982,
+  "marcel": -0.010254547363248878,
+  "last_obs": 7021,
+  "target_age_idx": 7
+ },
+ {
+  "player_id": 701762,
+  "player_name": "Nick Kurtz",
+  "age": 23,
+  "pa": 434,
+  "target": 0.06428761612436507,
+  "marcel": 0.0848432078975625,
+  "last_obs": 7022,
+  "target_age_idx": 5
+ },
+ {
+  "player_id": 702284,
+  "player_name": "Cole Young",
+  "age": 22,
+  "pa": 638,
+  "target": -0.008425383875634962,
+  "marcel": -0.00809331330749774,
+  "last_obs": 7024,
+  "target_age_idx": 4
+ },
+ {
+  "player_id": 702332,
+  "player_name": "Caleb Durbin",
+  "age": 26,
+  "pa": 586,
+  "target": 0.0008616161243650278,
+  "marcel": 0.009944770846267936,
+  "last_obs": 7025,
+  "target_age_idx": 8
+ },
+ {
+  "player_id": 702616,
+  "player_name": "Jackson Holliday",
+  "age": 22,
+  "pa": 354,
+  "target": -0.03233638387563498,
+  "marcel": -0.0021547652969617914,
+  "last_obs": 7029,
+  "target_age_idx": 4
+ },
+ {
+  "player_id": 802415,
+  "player_name": "Chandler Simpson",
+  "age": 25,
+  "pa": 612,
+  "target": -0.011755383875634962,
+  "marcel": -0.0036879653214325625,
+  "last_obs": 7030,
+  "target_age_idx": 7
+ },
+ {
+  "player_id": 804668,
+  "player_name": "Rafael Flores Jr.",
+  "age": 25,
+  "pa": 163,
+  "target": 0.05069261612436504,
+  "marcel": 0.005328507847376096,
+  "last_obs": 7031,
+  "target_age_idx": 7
+ },
+ {
+  "player_id": 805300,
+  "player_name": "Jakob Marsee",
+  "age": 25,
+  "pa": 616,
+  "target": 0.004401616124365015,
+  "marcel": 0.03292108207262168,
+  "last_obs": 7033,
+  "target_age_idx": 7
+ },
+ {
+  "player_id": 805367,
+  "player_name": "Chase Meidroth",
+  "age": 24,
+  "pa": 643,
+  "target": 0.02250261612436505,
+  "marcel": -0.004230048285629617,
+  "last_obs": 7034,
+  "target_age_idx": 6
+ },
+ {
+  "player_id": 805779,
+  "player_name": "Jacob Wilson",
+  "age": 24,
+  "pa": 337,
+  "target": -0.015846383875634973,
+  "marcel": 0.02866235311812354,
+  "last_obs": 7038,
+  "target_age_idx": 6
+ },
+ {
+  "player_id": 805811,
+  "player_name": "Bryce Eldridge",
+  "age": 21,
+  "pa": 448,
+  "target": 0.04448461612436505,
+  "marcel": 0.0050958144872828015,
+  "last_obs": 7039,
+  "target_age_idx": 3
+ },
+ {
+  "player_id": 807712,
+  "player_name": "Luke Keaschall",
+  "age": 23,
+  "pa": 620,
+  "target": 0.031580616124365024,
+  "marcel": 0.035089079887382524,
+  "last_obs": 7041,
+  "target_age_idx": 5
+ },
+ {
+  "player_id": 807713,
+  "player_name": "Matt Shaw",
+  "age": 24,
+  "pa": 202,
+  "target": 0.00821861612436503,
+  "marcel": 0.0007642658067359975,
+  "last_obs": 7042,
+  "target_age_idx": 6
+ },
+ {
+  "player_id": 807799,
+  "player_name": "Masataka Yoshida",
+  "age": 32,
+  "pa": 297,
+  "target": 0.013226616124365043,
+  "marcel": 0.009058591256150494,
+  "last_obs": 7045,
+  "target_age_idx": 14
+ },
+ {
+  "player_id": 808975,
+  "player_name": "Hyeseong Kim",
+  "age": 27,
+  "pa": 131,
+  "target": -0.023629383875634957,
+  "marcel": 0.0006422080078520853,
+  "last_obs": 7046,
+  "target_age_idx": 9
+ },
+ {
+  "player_id": 808982,
+  "player_name": "Jung Hoo Lee",
+  "age": 27,
+  "pa": 579,
+  "target": 0.0005636161243650628,
+  "marcel": 0.004788527917246044,
+  "last_obs": 7048,
+  "target_age_idx": 9
+ },
+ {
+  "player_id": 810938,
+  "player_name": "Ben Williamson",
+  "age": 25,
+  "pa": 286,
+  "target": -0.03604338387563494,
+  "marcel": -0.01735631493568035,
+  "last_obs": 7049,
+  "target_age_idx": 7
+ }
+]

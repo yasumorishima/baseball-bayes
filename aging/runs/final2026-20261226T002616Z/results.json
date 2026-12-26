@@ -1,0 +1,89 @@
+{
+ "n_players": 411,
+ "total_pa": 160697.0,
+ "wmae": {
+  "aging": 0.025865022789252907,
+  "no_aging": 0.02712803481605233,
+  "marcel": 0.026193345466549296
+ },
+ "wrmse": {
+  "aging": 0.032981873217364704,
+  "no_aging": 0.034286807092764326,
+  "marcel": 0.03340609750767217
+ },
+ "comparisons": {
+  "aging - marcel (wmae)": {
+   "diff": -0.00032832267729638806,
+   "ci95": [
+    -0.0013593642173361647,
+    0.0007064223993401715
+   ],
+   "half_width": 0.0010328933083381682,
+   "reading": "indistinguishable"
+  },
+  "aging - marcel (wrmse)": {
+   "diff": -0.0004242242903074664,
+   "ci95": [
+    -0.0015272144808729565,
+    0.0006767026240068413
+   ],
+   "half_width": 0.0011019585524398988,
+   "reading": "indistinguishable"
+  },
+  "aging - no_aging (wmae)": {
+   "diff": -0.0012630120267994212,
+   "ci95": [
+    -0.002008649069549942,
+    -0.0005379951979149917
+   ],
+   "half_width": 0.0007353269358174753,
+   "reading": "aging is better"
+  },
+  "aging - no_aging (wrmse)": {
+   "diff": -0.001304933875399622,
+   "ci95": [
+    -0.0020222849310645268,
+    -0.0005673432824851081
+   ],
+   "half_width": 0.0007274708242897093,
+   "reading": "aging is better"
+  }
+ },
+ "diagnostics": {
+  "read": "first",
+  "aging": {
+   "divergences": 0,
+   "divergences_per_chain": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "max_treedepth_hits": 0,
+   "max_rhat": 1.00432,
+   "min_ess_bulk": 1290.34,
+   "nan_diagnostic_constant": 2,
+   "nan_diagnostic_varying": 0,
+   "seconds": 119.2,
+   "fallback": false,
+   "valid": true
+  },
+  "no_aging": {
+   "divergences": 0,
+   "divergences_per_chain": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "max_treedepth_hits": 0,
+   "max_rhat": 1.00433,
+   "min_ess_bulk": 1636.11,
+   "nan_diagnostic_constant": 2,
+   "nan_diagnostic_varying": 0,
+   "seconds": 115.2,
+   "fallback": false,
+   "valid": true
+  }
+ }
+}
