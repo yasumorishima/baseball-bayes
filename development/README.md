@@ -1,5 +1,12 @@
 # Development tracker
 
+**2026: [RESULTS_2026.md](RESULTS_2026.md)** (rule merged first, [RULE_2026.md](RULE_2026.md); one run). The spread
+passes again (9.7% outside the 90% interval, sd of z 0.996). The uneven tails of 2025 below are **not shown** on 2026
+(21 above, 19 below), batters with 30-99 PA sit lower against their line than the rest, and the 2025 z does not tell
+the 2026 z (correlation +0.004). What follows is the 2025 page, unchanged.
+
+## 2025
+
 Where each batter's 2025 landed against the line the aging model expected
 for him: z = (actual - expected) / predictive sd, relative wOBA. Expected is
 the Kalman filter of [aging.stan](../aging/aging.stan) run through his seasons
